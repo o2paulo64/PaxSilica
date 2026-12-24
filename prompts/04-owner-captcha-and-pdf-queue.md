@@ -15,6 +15,8 @@ Programmatic fetchers and agents never bypass CAPTCHAs or Cloudflare human-verif
 | `CAP-010` | Medium | Reported BCDA eFOI map denial #1 (`462421872795`, June 2026 — held out of `graph/` as `UNVERIFIED` pending capture) | `https://www.foi.gov.ph/agencies/bcda/map-of-the-pax-silica-hub-in-new-clark-city/` | HTTP `403` on programmatic fetch; zero independent search hits | `runs/intake/owner-captures/CAP-010-foi-bcda-map-2026-06.txt` | `pending` |
 | `CAP-011` | Medium | Reported BCDA eFOI map denial #2 (`705314438995`, Aug–Sept 2026 — held out of `graph/` as `UNVERIFIED` pending capture) | `https://www.foi.gov.ph/agencies/bcda/official-project-site-boundary-map-and-geospatial-data-pax-silica-hub-new-clark-city/` | HTTP `403` on programmatic fetch; zero independent search hits | `runs/intake/owner-captures/CAP-011-foi-bcda-boundary-2026-09.txt` | `pending` |
 | `CAP-012` | Medium | NCIP Administrative Order No. 3, s. 2026 (2026 Revised FPIC Guidelines — needed for Wave 2 section verification) | `https://ncip.gov.ph/` | Portal `403` WAF | `runs/intake/owner-captures/CAP-012-ncip-ao-3-2026.pdf` | `pending` |
+| `CAP-013` | Medium | BSP Selected Economic & Financial Indicators (`sefi.pdf` — primary verification of Dec 2026 PHP/USD FX `₱64.029` / `₱64.057`) | `https://www.bsp.gov.ph/statistics/keystat/sefi.pdf` | Portal `403` WAF | `runs/intake/owner-captures/CAP-013-bsp-sefi-2026-12.pdf` | `pending` |
+| `CAP-014` | Low | PSA 2024 Costs and Returns of Palay Production (Central Luzon `₱58,932/ha` primary verification) & COA CDC 2022 Executive Summary | `https://psa.gov.ph/content/2024-costs-and-returns-palay-production` | Portal `403` WAF | `runs/intake/owner-captures/CAP-014-psa-palay-2024.txt` | `pending` |
 
 ---
 
