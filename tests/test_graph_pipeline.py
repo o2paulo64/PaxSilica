@@ -16,6 +16,15 @@ from build_graph import build_graph  # noqa: E402
 from validate_graph import TABLE_SPECS, validate_graph  # noqa: E402
 
 
+def init_empty_graph(root: Path) -> None:
+    graph_dir = root / "graph"
+    graph_dir.mkdir(parents=True, exist_ok=True)
+    for filename, spec in TABLE_SPECS.items():
+        with (graph_dir / filename).open("w", encoding="utf-8", newline="") as fh:
+            writer = csv.writer(fh)
+            writer.writerow(spec["columns"])
+
+
 def append_row(csv_path: Path, row: dict[str, str]) -> None:
     with csv_path.open("r", encoding="utf-8", newline="") as fh:
         header = next(csv.reader(fh))
@@ -37,7 +46,7 @@ class TestGraphPipeline(unittest.TestCase):
     def test_valid_populated_graph_compiles_with_root_counts(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            shutil.copytree(REPO_ROOT / "graph", root / "graph")
+            init_empty_graph(root)
 
             append_row(
                 root / "graph" / "sources.csv",
@@ -149,7 +158,7 @@ class TestGraphPipeline(unittest.TestCase):
     def test_validator_enforces_epistemic_guards(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            shutil.copytree(REPO_ROOT / "graph", root / "graph")
+            init_empty_graph(root)
 
             # Circular upstream chain + invalid primary on news + bad calendar date + redirect URL
             append_row(

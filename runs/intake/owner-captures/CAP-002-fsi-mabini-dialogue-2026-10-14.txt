@@ -1,0 +1,23 @@
+source_url: https://fsi.gov.ph/2026/10/14/mabini-dialogue-weighs-opportunities-and-risks-of-pax-silica/
+capture_route: Existing Chrome tab, rendered official page text excluding navigation and sharing controls
+accessed_at: 2026-12-24
+
+Mabini Dialogue weighs opportunities and risks of Pax Silica
+
+MANILA, 7 October 2026 — The Foreign Service Institute (FSI), through its Center for International Relations and Strategic Studies (CIRSS), convened the Mabini Dialogue “Pax or Faux Silica? Ensuring a Just Transition in the Global Tech Race” on 7 October 2026. The Dialogue examined the opportunities and challenges of the Philippines’ participation in the Pax Silica Initiative (PSI), a US-led framework on artificial intelligence and supply chain security that the Philippines joined in April 2026.
+
+Assistant Secretary Kenneth T. Yap of the Department of Trade and Industry’s Foreign Trade and Service Corps served as main speaker, with Mr. Ian Aragoza, Senior Data Engineer and Chairperson of the Computer Professionals’ Union (CPU), as discussant.
+
+Assistant Secretary Yap outlined how the Philippines can leverage its participation in the PSI to attract foreign direct investment, strengthen domestic manufacturing, and expand its role in global artificial intelligence (AI) and semiconductor value chains.
+
+He stressed the need to address high energy and logistics costs and bureaucratic barriers in order to support industrial development and job creation. He also identified priorities for strengthening domestic technological capabilities, expanding advanced semiconductor exports, maximizing critical mineral resources, and enhancing the Philippines’ position in global technology supply chains.
+
+Mr. Aragoza offered a civil society and technology-sector perspective. He called for inclusive and sustainable industrial development, environmental and social safeguards for local and indigenous communities, and the translation of technological advancement into meaningful technology transfer, skills development, and expanded opportunities for Filipino workers and domestic enterprises.
+
+The Dialogue underscored the need to align the Philippines’ strategic and economic goals with environmental and social priorities amid growing regional competition for investment in critical minerals, AI infrastructure, and semiconductors. Participants highlighted the importance of transparent policymaking, effective safeguards, and public engagement in ensuring that participation in the PSI serves sustainable industrial development and national objectives.
+
+Through the Mabini Dialogue Series, FSI-CIRSS continues to foster informed policy discussions on emerging issues shaping Philippine foreign policy and advancing the national interest. END
+
+FSI Director General Neil Frank R. Ferrer welcomes participants to the Mabini Dialogue on the Pax Silica Initiative, underscoring the value of informed discourse on emerging challenges and opportunities in the global technology and semiconductor landscape.
+Assistant Secretary Kenneth T. Yap of the Department of Trade and Industry’s Foreign Trade and Service Corps and Mr. Ian Aragoza, Senior Data Engineer and Chairperson of the Computer Professionals’ Union, exchange views during the open forum.
+Participants from government agencies, the diplomatic corps, the private sector, academe, and civil society follow the discussion, reflecting cross-sectoral interest in the intersection of technology and diplomacy.

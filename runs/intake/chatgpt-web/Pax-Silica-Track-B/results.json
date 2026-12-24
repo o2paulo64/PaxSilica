@@ -1,0 +1,92 @@
+{
+  "assumptions": {
+    "it_mw": 100,
+    "utilization": 1.0,
+    "alternative_takeup": 1.0,
+    "hours_year": 8760,
+    "overlap_assumption_last_jobs_row": "none, stress only"
+  },
+  "area_ha": 1618.74256896,
+  "excess_conditional_ha": 618.74256896,
+  "remaining_after_open_space_ha": 971.2455413759999,
+  "gross_grace_comparator_php": 2589988110.336,
+  "ex_vat_grace_comparator_php": 2312489384.2285714,
+  "flat_php_m2_per_paid_year": {
+    "25": 148.2632288802992,
+    "23": 161.15568356554263
+  },
+  "metro_sale_nominal_pct": 100.0,
+  "monthly_taxable_equivalent_php": {
+    "130000": {
+      "low": 200160.2564102564,
+      "high": 215117.52136752135
+    },
+    "190000": {
+      "low": 151798.24561403508,
+      "high": 164078.94736842104
+    },
+    "990000": {
+      "low": 52577.86195286195,
+      "high": 55523.9898989899
+    }
+  },
+  "tax_php_utilities_pay_sensitivity": 19082536000.0,
+  "cooling_singapore_withdrawal": {
+    "facility_GWh_year": 1138.8,
+    "water_m3_year": 1375320.0,
+    "water_MLD": 3.768
+  },
+  "cooling_apac_cooling_humidification": {
+    "facility_GWh_year": 1121.28,
+    "water_m3_year": 219000.0,
+    "water_MLD": 0.6
+  },
+  "hub_water_to_wells_capacity_ratio": [
+    3.25,
+    4.5
+  ],
+  "hub_water_million_m3_year_if_continuous": [
+    23.725,
+    32.85
+  ],
+  "hub_full_draw_TWh_year": 26.28,
+  "hub_to_2025_peak_pct": 21.677866897897246,
+  "hub_to_aug_2026_dependable_pct": 14.664190047903022,
+  "ph_coal_gross_import_ratio": 0.8647032674378715,
+  "ph_coal_net_import_ratio": 0.6959230608404765,
+  "ph_lng_gas_ratio": 0.46348588758539827,
+  "class_usd_per_kwh": {
+    "2024": {
+      "meralco_industrial": 0.15464988209255603,
+      "meralco_commercial": 0.17699207724813976,
+      "meralco_residential": 0.21190175717873933,
+      "clark_electric_industrial": 0.11345645977444856,
+      "clark_electric_commercial": 0.11607468576924353,
+      "clark_electric_residential": 0.11694742776750851
+    },
+    "2025": {
+      "meralco_industrial": 0.17459320999354838,
+      "meralco_commercial": 0.19963446720377845,
+      "meralco_residential": 0.23337060538978283,
+      "clark_electric_industrial": 0.11268565744603523,
+      "clark_electric_commercial": 0.115468019358283,
+      "clark_electric_residential": 0.11668530269489141
+    }
+  },
+  "fuel_share_pct": {
+    "2024": {
+      "coal": 63.22167885596107,
+      "oil": 0.6678832032692904,
+      "natural_gas": 19.992083472472437,
+      "renewable": 16.1183544682972
+    },
+    "2025": {
+      "coal": 56.90702258842751,
+      "oil": 0.16347807479584742,
+      "natural_gas": 24.23844474401123,
+      "renewable": 18.691054592765415
+    }
+  },
+  "incremental_npv_php": null,
+  "npv_status": "NOT FOUND"
+}
