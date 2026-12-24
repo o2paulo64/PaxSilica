@@ -18,6 +18,11 @@
 
 ## 1. Reconciled Financial, Lease & Tax Accounting (`models/fiscal_jobs_model.py`)
 
+### Late-2026 Macroeconomic & Fiscal Backdrop (`DOC-030`, BSP SEFI `2026-12-23`, `CLM-058`)
+Direct primary verification of BSP's December 23, 2026 *Selected Economic and Financial Indicators* ([`DOC-030`](../../documents/pdfs/DOC-030-2026-12-23-bsp-sefi.pdf), `SRC-210`) confirms both why Philippine officials are eager for high-value foreign investment **and** why the Treasury has tight fiscal headroom for unpriced land giveaways or transmission subsidies:
+- **Slower growth, higher inflation & tighter rates:** Q1–Q3 2026 real GDP growth slowed to **`2.5%`** (vs `4.9%` in Q1–Q3 2025), Oct 2026 unemployment rose to **`5.7% p`** (vs `5.0%`), Jan–Nov headline inflation climbed to **`5.8%`** (`6.1%` outside NCR vs `1.4%` in 2025), and the Monetary Board hiked the Target RRP Rate `+25 bps` on Dec 17 to **`5.75%`** effective Dec 18, 2026.
+- **External, FX & debt pressures:** The peso averaged **`₱64.057/US$`** (`1–22 Dec 2026`; end-Dec 22 **`₱64.206`**, up from `₱57.505` in 2025 and `₱61.093` Jan–Nov 2026), Jan–Sep Net FDI fell to **`US$5,399m p`** (vs `US$6,019m p`), end-Nov BSP gross reserves declined to **`US$100,517m`** (`6.2` months cover), end-Sep external debt reached **`US$157,815m`** (`32.3% p` of GDP), and end-Oct National Government debt stood at **`₱19,955B`** (`₱13,378B` domestic + `₱6,577B` external; `66.9%` of GDP at end-Sep). *(Note: SEFI prints annual FX to 3 decimals and omits standalone May 2026 and Dec 1–17 sub-windows; using Dec 1–22 `₱64.057` vs Dec 1–17 `₱64.029` leaves Shin Clark purchased power identical at `US$0.1046/kWh` at 4 decimals.)*
+
 ### Lease Comparison: `DOC-001` vs. BCDA IE1 (2024) & Filinvest NCC (2026)
 
 | Parameter | `DOC-001` Pax Silica Offer (`1,618.74 ha`) | BCDA IE1 Benchmark (`100 ha` → scaled `1,618.74 ha`) | Filinvest Innovation Park (`SRC-137`, Nov 2026) |
@@ -58,7 +63,7 @@ Using **PIDS DP 2026-01 Table 9** (`SRC-127`, 2023 FIES monthly cutoffs for a fa
 | Profile | Primary Upside Channel | Primary Downside / Risk Channel | Quantified Sensitivity (`households_model.py`) |
 | :--- | :--- | :--- | :--- |
 | **1. Tarlac minimum-wage family** | Construction or estate service shifts (`₱600` / `₱645` day) | Electricity hikes (`₱25–₱100/mo` per `100 kWh`), commute erosion (`4` lost workdays = `₱2,580` > `₱990` monthly raise on 22 days) | `+1` extra paid day covers `₱25–₱100` bill hike (`+₱500–₱620` partial net), **only if hired** |
-| **2. Irrigated Tarlac farm household** | Local food demand if land & irrigation stay intact | Permanent farmland/irrigation loss; one-time `₱300,000/ha` offer (`SRC-123`) vs recurring multi-year crop income | `1 ha` one-time offer = `₱300,000` (outside recurring monthly cash); recurring dry-season water risk |
+| **2. Irrigated Tarlac farm household** | Local food demand if land & irrigation stay intact | Permanent farmland/irrigation loss; one-time `₱300,000/ha` offer (`SRC-123`) vs recurring multi-year crop income | `1 ha` one-time offer = `₱300,000` (outside recurring monthly cash); regional PSA 2024 Central Luzon palay net returns benchmark = **`₱58,932/ha`** (`SRC-211`, regional average only, not Capas parcel value); dry-season water risk |
 | **3. Indigenous Ayta household** | Genuine FPIC-governed community equity, protected tenure, jobs | Ancestral-domain displacement, stream loss, unpaid revenue shares (`DSP-013`) | Land/collective rights **cannot** be priced via `₱300,000/ha` farm analogue (`actual_compensation = None`) |
 | **4. Metro Manila middle-income family** | Macro tech growth & cheaper digital services if domestic compute expands | Grid-connected WESM/network tariff pass-through across Luzon | `₱100/mo` per `100 kWh` = `0.18%` of `₱55,492` lower-middle cut / `0.72%` of `₱13,873` poverty cut (2023 PHP) |
 | **5. Software engineer (Rizal)** | Higher-tier AI/cloud engineering roles *if* R&D/local compute access is mandated | Pure remote-hosted hyperscale shell creates minimal local software demand | Depends on procurement & local compute access (no occupational wage assumed) |

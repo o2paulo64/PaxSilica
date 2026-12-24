@@ -1,6 +1,6 @@
 # Pax Silica in the Philippines — Quick Start (5-Minute & 15-Minute Guides)
 
-**Evidence cutoff:** `2026-12-24` (`Asia/Manila`, `UTC+8`) · **Canonical Graph:** `482` nodes, `60` edges, `208` verified sources, `56` fact-checked claims, `28` cross-family disputes ([Explore Interactively](../site/))
+**Evidence cutoff:** `2026-12-24` (`Asia/Manila`, `UTC+8`) · **Canonical Graph:** `493` nodes, `65` edges, `213` verified sources, `59` fact-checked claims, `28` cross-family disputes ([Explore Interactively](../site/))
 
 ---
 
@@ -48,4 +48,4 @@ For an AI-enthusiastic Filipino reader, the choice is **not** "sign a blank chec
 ### Where to Go Next
 - **Decision-makers & negotiators:** Read the [Executive Summary](EXECUTIVE_SUMMARY.md), [Philippine Negotiating Term Sheet](negotiating-term-sheet.md), and [Final Assessment](final-assessment.md).
 - **Engineers, economists & skeptics:** Run the offline Python models in [`models/`](../models/) or open the interactive explorer in [`site/`](../site/).
-- **Researchers & journalists:** Inspect all 11 CSV tables in [`graph/`](../graph/), 13 archived primary PDFs in [`documents/pdfs/`](../documents/pdfs/), 28 resolved disputes in [`clash/disputes.csv`](../clash/disputes.csv), and Claude Opus 5.5's independent essay in [`opinions/`](../opinions/).
+- **Researchers & journalists:** Inspect all 11 CSV tables in [`graph/`](../graph/), 15 archived primary PDFs in [`documents/pdfs/`](../documents/pdfs/), 28 resolved disputes in [`clash/disputes.csv`](../clash/disputes.csv), and Claude Opus 5.5's independent essay in [`opinions/`](../opinions/).

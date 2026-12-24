@@ -1,28 +1,28 @@
 {
   "schema_version": "1.1.0",
-  "generated_at_manila": "2026-12-24T19:53:19+08:00",
+  "generated_at_manila": "2026-12-24T20:42:40+08:00",
   "summary": {
-    "total_nodes": 482,
-    "total_edges": 60,
+    "total_nodes": 493,
+    "total_edges": 65,
     "table_counts": {
-      "sources": 208,
-      "entities": 33,
-      "documents": 28,
+      "sources": 213,
+      "entities": 34,
+      "documents": 30,
       "projects": 13,
       "investments": 13,
       "events": 60,
-      "claims": 56,
+      "claims": 59,
       "countries": 36,
       "stakeholders": 19,
       "open_questions": 16,
-      "edges": 60
+      "edges": 65
     },
     "claim_verdicts": {
       "false": 8,
       "insufficient_evidence": 3,
       "misleading": 10,
       "mixed": 10,
-      "supported": 25
+      "supported": 28
     },
     "open_questions_status": {
       "blocked": 1,
@@ -4811,8 +4811,123 @@
         "upstream_id": "",
         "local_pdf_path": "",
         "sha256": "",
-        "limitations": "run_ref=AST-W3, verified_by=neon-high; documents closure-guarantee continuity gap on title transfer; paired with Western Australia MRF (SRC-209) & DENR 2010 Clark/Subic POPs demo.",
+        "limitations": "run_ref=AST-W3, verified_by=neon-high; documents closure-guarantee continuity gap on title transfer; paired with Western Australia MRF (AST-W3-SRC-078) & DENR 2010 Clark/Subic POPs demo.",
         "root_source_id": "SRC-208"
+      }
+    },
+    {
+      "id": "SRC-209",
+      "type": "source",
+      "label": "NCIP Administrative Order No. 3, Series of 2026 — The 2026 Guidelines on Free and Prior Informed Consent and Related Processes (with CEB Resolution No. 2026-10-05-026)",
+      "attributes": {
+        "source_id": "SRC-209",
+        "title": "NCIP Administrative Order No. 3, Series of 2026 — The 2026 Guidelines on Free and Prior Informed Consent and Related Processes (with CEB Resolution No. 2026-10-05-026)",
+        "author": "National Commission on Indigenous Peoples (NCIP)",
+        "publisher": "NCIP",
+        "url": "https://ncip.gov.ph/wp-content/uploads/2026/11/redacted_NCIP-AO.-3-Series-of-2026-otherwise-known-as-the-2026-Guidelines-on-Free-and-Prior-Informed-Consent-and-Related-Processes-Copy.pdf",
+        "archive_url": "",
+        "published_at": "2026-09-28",
+        "accessed_at": "2026-12-24",
+        "source_type": "official_document",
+        "verification_status": "primary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "documents/pdfs/DOC-029-2026-09-28-ncip-ao-3-2026-fpic-guidelines.pdf",
+        "sha256": "25c3a338df53237b4f701c86e8f6ba88201992e7d55a0890553bce88a5a57322",
+        "limitations": "run_ref=CAP-012, verified_by=astra-high|neon-high; approved 2026-05-04 per scanned pp. 67-68 (CEB Resolution No. 2026-10-05-026, Series of 2026) and indexed 2026-09-28 on ncip.gov.ph; §132 newspaper/OG publication and UP Law Center ONAR registration dates remain unverified (claimed Oct 14 effectivity unconfirmed).",
+        "root_source_id": "SRC-209"
+      }
+    },
+    {
+      "id": "SRC-210",
+      "type": "source",
+      "label": "Bangko Sentral ng Pilipinas (BSP) — Philippines Selected Economic and Financial Indicators (SEFI, Dec 23, 2026 Edition)",
+      "attributes": {
+        "source_id": "SRC-210",
+        "title": "Bangko Sentral ng Pilipinas (BSP) — Philippines Selected Economic and Financial Indicators (SEFI, Dec 23, 2026 Edition)",
+        "author": "Bangko Sentral ng Pilipinas (BSP)",
+        "publisher": "BSP",
+        "url": "https://www.bsp.gov.ph/statistics/keystat/sefi.pdf",
+        "archive_url": "",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24",
+        "source_type": "dataset",
+        "verification_status": "primary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "documents/pdfs/DOC-030-2026-12-23-bsp-sefi.pdf",
+        "sha256": "d90586ddd23569316a0ee6c5a7da565e0655771f5bef45eda373fa40ef203ac9",
+        "limitations": "run_ref=CAP-013, verified_by=astra-high|neon-high; rolling SEFI URL archived 2026-12-23 edition; confirms 1-22 Dec 2026 avg P64.057/US$ & 2026 macro indicators with exact preliminary (p) tags; May 2026 and Dec 1-17 sub-windows absent from SEFI.",
+        "root_source_id": "SRC-210"
+      }
+    },
+    {
+      "id": "SRC-211",
+      "type": "source",
+      "label": "Philippine Statistics Authority (PSA) — 2024 Costs and Returns of Palay Production (Release No. 2025-245)",
+      "attributes": {
+        "source_id": "SRC-211",
+        "title": "Philippine Statistics Authority (PSA) — 2024 Costs and Returns of Palay Production (Release No. 2025-245)",
+        "author": "Philippine Statistics Authority (PSA)",
+        "publisher": "PSA",
+        "url": "https://psa.gov.ph/content/2024-costs-and-returns-palay-production",
+        "archive_url": "",
+        "published_at": "2025-07-15",
+        "accessed_at": "2026-12-24",
+        "source_type": "dataset",
+        "verification_status": "primary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "",
+        "sha256": "",
+        "limitations": "run_ref=CAP-014, verified_by=astra-high|neon-high; narrative release captured verbatim in runs/intake/owner-captures/CAP-014-psa-palay-2024.txt (P14.52/kg, P59,695/ha cost, P36,211/ha national net returns, P58,932/ha Central Luzon, P53,407/ha Ilocos); regional benchmark cannot establish Capas parcel income or buyout adequacy.",
+        "root_source_id": "SRC-211"
+      }
+    },
+    {
+      "id": "SRC-212",
+      "type": "source",
+      "label": "IEA Coal 2026 (Analysis and Forecast to 2031) — Nickel-Linked Coal Consumption in Indonesia (pp. 125-131, CC BY 4.0)",
+      "attributes": {
+        "source_id": "SRC-212",
+        "title": "IEA Coal 2026 (Analysis and Forecast to 2031) — Nickel-Linked Coal Consumption in Indonesia (pp. 125-131, CC BY 4.0)",
+        "author": "International Energy Agency (IEA)",
+        "publisher": "IEA",
+        "url": "https://www.iea.org/reports/coal-2026/nickel-linked-coal-consumption-in-indonesia",
+        "archive_url": "",
+        "published_at": "2026",
+        "accessed_at": "2026-12-24",
+        "source_type": "think_tank",
+        "verification_status": "verified_secondary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "",
+        "sha256": "",
+        "limitations": "run_ref=AST-W3|CAP-W3-029, verified_by=astra-high|neon-high; CC BY 4.0 chapter pp. 125-131 extracted verbatim in runs/intake/owner-captures/CAP-W3-029-iea-coal-2026-indonesia-nickel.txt (parent PDF not committed); IEA national model estimates (12 Mt 2019 -> 71 Mt 2025; 2.4 GW -> ~16.2 GW captive coal), not plant-metered or Indonesian statutory text.",
+        "root_source_id": "SRC-212"
+      }
+    },
+    {
+      "id": "SRC-213",
+      "type": "source",
+      "label": "Business & Human Rights Resource Centre — Indonesia Weda Bay Industrial Park (IWIP) Project Profile (Updated Sept 4, 2026)",
+      "attributes": {
+        "source_id": "SRC-213",
+        "title": "Business & Human Rights Resource Centre — Indonesia Weda Bay Industrial Park (IWIP) Project Profile (Updated Sept 4, 2026)",
+        "author": "Business & Human Rights Resource Centre",
+        "publisher": "BHRRC",
+        "url": "https://www.business-humanrights.org/en/latest-news/indonesia-weda-bay-industrial-park-iwip/",
+        "archive_url": "",
+        "published_at": "2026-09-04",
+        "accessed_at": "2026-12-24",
+        "source_type": "advocacy_report",
+        "verification_status": "verified_secondary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "",
+        "sha256": "",
+        "limitations": "run_ref=CAP-W3-106, verified_by=astra-high|neon-high; profile & Feb 9, 2026 article listing captured in runs/intake/owner-captures/CAP-W3-106-bhrrc-iwip.txt; separate Feb 9 labor-rights article body and underlying Finnwatch report remain on hold (partial W/C).",
+        "root_source_id": "SRC-213"
       }
     },
     {
@@ -5513,6 +5628,26 @@
         "last_verified": "2026-12-24",
         "source_ids": [
           "SRC-137"
+        ]
+      }
+    },
+    {
+      "id": "ENT-034",
+      "type": "entity",
+      "label": "Bangko Sentral ng Pilipinas (BSP)",
+      "attributes": {
+        "entity_id": "ENT-034",
+        "name": "Bangko Sentral ng Pilipinas (BSP)",
+        "entity_type": "government_agency",
+        "jurisdiction": "Philippines",
+        "role_summary": "Central bank of the Philippines publishing official PHP/USD FX rates, monetary policy decisions (5.75% Target RRP eff. Dec 18, 2026), and Selected Economic and Financial Indicators (SEFI).",
+        "aliases": "BSP|Central Bank of the Philippines",
+        "as_of": "2026-12-24",
+        "run_ref": "CAP-013",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "source_ids": [
+          "SRC-210"
         ]
       }
     },
@@ -6337,6 +6472,64 @@
         "last_verified": "2026-12-24",
         "source_ids": [
           "SRC-128"
+        ]
+      }
+    },
+    {
+      "id": "DOC-029",
+      "type": "document",
+      "label": "NCIP Administrative Order No. 3, Series of 2026 — The 2026 Guidelines on Free and Prior Informed Consent and Related Processes (CEB Resolution No. 2026-10-05-026)",
+      "attributes": {
+        "document_id": "DOC-029",
+        "title": "NCIP Administrative Order No. 3, Series of 2026 — The 2026 Guidelines on Free and Prior Informed Consent and Related Processes (CEB Resolution No. 2026-10-05-026)",
+        "issuer_entity_id": "ENT-008",
+        "parties": "ENT-008",
+        "document_date": "2026-05-04",
+        "effective_date": "",
+        "stage": "signed",
+        "legal_force": "administrative_order",
+        "clause_index": "§§3-8 CP/CNO/FPIC/precautionary|§§17,124 no auto-renewal|§20(5) coordinates & KML|§24(6) multi-AD bar|§§34-37 CNO & FBI on AD claims|§§39(A)(5),42 GOCC non-commercial C vs PPP/impact A/B|§§51-56 consensus & deemed denial|§59 admin matter-of-course CP|§§85-93 benefits, non-substitution & cash bond|§99 blacklisting|§103 dispute trust account|§§104,107 prohibited acts|§126 excluded areas|§§129-132 transitory, repeal & effectivity",
+        "obligations": "Restricts GOCC/GAA Category C treatment to non-commercial projects (§42); routes PPP, natural-resource use, or significant/irreversible/displacement projects to Category A or B FPIC; requires coordinates/KML up front (§20(5)), FBI checks on existing AD claims (§36), pre-build cash performance bond (§92), NCIP dispute trust account (§103), and bars clandestine individual negotiations (§104(e)); accelerates admin CP issuance after complete signed-MOA FPIC report (§59).",
+        "money_terms": "Negotiated benefit/profit share from AD natural resources plus damage compensation (§85); mandatory economic renegotiation clause (§86(m)); benefits non-substitutable for statutory duties (§88); pre-build cash performance bond in NCIP Regional Trust Account returned on decommissioning or MOA termination, whichever comes first (§92); earmarked trust account during disputes (§103).",
+        "missing_items": "Dated proof of §132 newspaper/Official Gazette publication and UP Law Center ONAR registration (claimed Oct 14 effectivity unverified); approved §128 standardized templates; Region III spatial overlay against Annex A / HB 11758.",
+        "supersedes_doc_id": "",
+        "local_pdf_path": "documents/pdfs/DOC-029-2026-09-28-ncip-ao-3-2026-fpic-guidelines.pdf",
+        "local_text_path": "documents/text/DOC-029-2026-09-28-ncip-ao-3-2026-fpic-guidelines.txt",
+        "sha256": "25c3a338df53237b4f701c86e8f6ba88201992e7d55a0890553bce88a5a57322",
+        "run_ref": "CAP-012",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "source_ids": [
+          "SRC-209"
+        ]
+      }
+    },
+    {
+      "id": "DOC-030",
+      "type": "document",
+      "label": "BSP Philippines Selected Economic and Financial Indicators (SEFI, Dec 23, 2026 Edition)",
+      "attributes": {
+        "document_id": "DOC-030",
+        "title": "BSP Philippines Selected Economic and Financial Indicators (SEFI, Dec 23, 2026 Edition)",
+        "issuer_entity_id": "ENT-034",
+        "parties": "ENT-034",
+        "document_date": "2026-12-23",
+        "effective_date": "2026-12-23",
+        "stage": "measured_outcome",
+        "legal_force": "official_statistical_release",
+        "clause_index": "p1 I.C Q1-Q3 GDP 2.5%|p3 I.O Oct unemp 5.7%p|p3 II.A Jan-Nov CPI 5.8%/6.1%|p3 IV.A FX 1-22 Dec P64.057|p4 IV.I Jan-Sep Net FDI $5,399m p|p4 IV.L End-Nov GIR $100,517m|p4 IV.M End-Sep Ext Debt $157,815m|p6 VII.A.5 Dec 17 RRP 5.75%|p8 X.A End-Oct NG Debt P19,955B",
+        "obligations": "Official central-bank macroeconomic and exchange-rate statistical release (no project obligations).",
+        "money_terms": "1-22 Dec 2026 FX avg P64.057/US$ (end-Dec 22 P64.206; Jan-Nov 2026 P61.093; 2025 P57.505; 2024 P57.291); Monetary Board Target RRP hiked +25 bps on Dec 17 to 5.75% eff. Dec 18, 2026; End-Oct NG debt P19,955B (P13,378B domestic + P6,577B external).",
+        "missing_items": "May 2026 monthly average and Dec 1-17 sub-window FX cells (require separate BSP Table 13 monthly/daily series); fourth decimal places on annual FX.",
+        "supersedes_doc_id": "",
+        "local_pdf_path": "documents/pdfs/DOC-030-2026-12-23-bsp-sefi.pdf",
+        "local_text_path": "documents/text/DOC-030-2026-12-23-bsp-sefi.txt",
+        "sha256": "d90586ddd23569316a0ee6c5a7da565e0655771f5bef45eda373fa40ef203ac9",
+        "run_ref": "CAP-013",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "source_ids": [
+          "SRC-210"
         ]
       }
     },
@@ -10720,6 +10913,124 @@
       }
     },
     {
+      "id": "CLM-057",
+      "type": "claim",
+      "label": "NCIP Administrative Order No. 3, Series of 2026 (approved May 4, 2026 via CEB Resolution No. 2026-10-05-026; §132 publication/ONAR effectivity unverified) limits GOCC/GAA Category C processing strictly to non-commercial projects (§42), routes PPP, resource-use, displacement, or significant/irreversible-impact projects to Category A/B FPIC (§§39(A)(5), 42), requires upfront coordinates/KML (§20(5)), FBI checks on existing AD claims (§36), pre-build cash performance bonds (§92), and dispute trust accounts (§103), bans clandestine individual negotiations (§104(e)), and introduces administrative matter-of-course CP issuance after a complete signed-MOA FPIC report (§59).",
+      "attributes": {
+        "claim_id": "CLM-057",
+        "claim": "NCIP Administrative Order No. 3, Series of 2026 (approved May 4, 2026 via CEB Resolution No. 2026-10-05-026; §132 publication/ONAR effectivity unverified) limits GOCC/GAA Category C processing strictly to non-commercial projects (§42), routes PPP, resource-use, displacement, or significant/irreversible-impact projects to Category A/B FPIC (§§39(A)(5), 42), requires upfront coordinates/KML (§20(5)), FBI checks on existing AD claims (§36), pre-build cash performance bonds (§92), and dispute trust accounts (§103), bans clandestine individual negotiations (§104(e)), and introduces administrative matter-of-course CP issuance after a complete signed-MOA FPIC report (§59).",
+        "topic": "indigenous_rights",
+        "place": "Philippines / New Clark City",
+        "as_of": "2026-12-24",
+        "evidence_type": "verified_fact",
+        "verdict": "supported",
+        "confidence": "high",
+        "origin_source_id": "SRC-209",
+        "first_seen": "2026-05-04",
+        "source_ids": [
+          "SRC-209",
+          "SRC-057"
+        ],
+        "locators": [
+          "DOC-029#p15",
+          "DOC-029#p20",
+          "DOC-029#p29",
+          "DOC-029#p50",
+          "DOC-029#p56",
+          "DOC-029#p66"
+        ],
+        "counterevidence": "AO §59 accelerates administrative issuance only after a complete FPIC report containing a signed, validated community MOA (expiry without signed MOA is deemed denial under §56); §92 returns unused cash bond upon completed decommissioning or MOA termination, whichever comes first, creating a potential early-termination closure gap; §34 allows dispensing with on-site FBI on sufficient records.",
+        "uncertainty": "Dated proof of §132 newspaper/Official Gazette publication and UP Law Center ONAR registration (claimed Oct 14, 2026 effectivity) remains unverified, and no Clark application, overlap finding, or Nov 2026 violation is established by the order's text.",
+        "revision_trigger": "Official Gazette/newspaper publication and ONAR registration proof for NCIP AO 3 s. 2026, plus NCIP Region III docket and Annex A overlap records (QST-015).",
+        "superseded_by": "",
+        "run_ref": "CAP-012",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "independent_root_sources": [
+          "SRC-057",
+          "SRC-209"
+        ],
+        "independent_root_count": 2
+      }
+    },
+    {
+      "id": "CLM-058",
+      "type": "claim",
+      "label": "BSP's December 23, 2026 official SEFI release (DOC-030) verifies PHP/USD period averages of P64.057 (1-22 Dec 2026; end-Dec 22 P64.206), P61.093 (Jan-Nov 2026), P57.505 (2025), and P57.291 (2024), alongside late-2026 macroeconomic strain: 2.5% Q1-Q3 real GDP growth (vs 4.9% in 2025), 5.8% Jan-Nov headline inflation (6.1% AONCR), a Dec 17 Monetary Board hike to 5.75% Target RRP (eff. Dec 18), 5.7%p Oct unemployment, US$5,399m p Jan-Sep Net FDI (vs US$6,019m p), US$100,517m end-Nov GIR, US$157,815m end-Sep external debt, and P19,955B end-Oct National Government debt.",
+      "attributes": {
+        "claim_id": "CLM-058",
+        "claim": "BSP's December 23, 2026 official SEFI release (DOC-030) verifies PHP/USD period averages of P64.057 (1-22 Dec 2026; end-Dec 22 P64.206), P61.093 (Jan-Nov 2026), P57.505 (2025), and P57.291 (2024), alongside late-2026 macroeconomic strain: 2.5% Q1-Q3 real GDP growth (vs 4.9% in 2025), 5.8% Jan-Nov headline inflation (6.1% AONCR), a Dec 17 Monetary Board hike to 5.75% Target RRP (eff. Dec 18), 5.7%p Oct unemployment, US$5,399m p Jan-Sep Net FDI (vs US$6,019m p), US$100,517m end-Nov GIR, US$157,815m end-Sep external debt, and P19,955B end-Oct National Government debt.",
+        "topic": "finance",
+        "place": "Philippines",
+        "as_of": "2026-12-24",
+        "evidence_type": "verified_fact",
+        "verdict": "supported",
+        "confidence": "high",
+        "origin_source_id": "SRC-210",
+        "first_seen": "2026-12-23",
+        "source_ids": [
+          "SRC-210"
+        ],
+        "locators": [
+          "DOC-030#p1",
+          "DOC-030#p3",
+          "DOC-030#p4",
+          "DOC-030#p6",
+          "DOC-030#p8"
+        ],
+        "counterevidence": "BSP's SEFI prints annual FX to 3 decimals and omits standalone May 2026 and Dec 1-17 FX sub-windows used in power_model.py (Dec 1-17 P64.029 vs Dec 1-22 P64.057 yields the same US$0.1046/kWh at 4 decimals); several 2026 figures carry BSP preliminary (p) flags.",
+        "uncertainty": "Full-year 2026 GDP, Q4 FDI, and year-end debt/FX figures remain subject to official 2027 revisions.",
+        "revision_trigger": "Release of BSP's Q1 2027 SEFI and full-year 2026 PSA national accounts.",
+        "superseded_by": "",
+        "run_ref": "CAP-013",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "independent_root_sources": [
+          "SRC-210"
+        ],
+        "independent_root_count": 1
+      }
+    },
+    {
+      "id": "CLM-059",
+      "type": "claim",
+      "label": "IEA's Coal 2026 chapter (SRC-212, CC BY 4.0 pp. 125-131) estimates Indonesia's primary nickel-sector coal consumption rose nearly sixfold from 12 Mt (2019) to 71 Mt (2025) — 95% in RKEF operations and over 60% in off-grid captive power — while dedicated captive coal capacity rose from 2.4 GW (2019) to ~16.2 GW (2026) and every 1% saprolite ore-grade decline increases RKEF coal use by an estimated 8% at 100% coal power.",
+      "attributes": {
+        "claim_id": "CLM-059",
+        "claim": "IEA's Coal 2026 chapter (SRC-212, CC BY 4.0 pp. 125-131) estimates Indonesia's primary nickel-sector coal consumption rose nearly sixfold from 12 Mt (2019) to 71 Mt (2025) — 95% in RKEF operations and over 60% in off-grid captive power — while dedicated captive coal capacity rose from 2.4 GW (2019) to ~16.2 GW (2026) and every 1% saprolite ore-grade decline increases RKEF coal use by an estimated 8% at 100% coal power.",
+        "topic": "geopolitics",
+        "place": "Indonesia",
+        "as_of": "2026-12-24",
+        "evidence_type": "independent_estimate",
+        "verdict": "supported",
+        "confidence": "high",
+        "origin_source_id": "SRC-212",
+        "first_seen": "2026",
+        "source_ids": [
+          "SRC-212",
+          "SRC-206"
+        ],
+        "locators": [
+          "SRC-212@p125",
+          "SRC-212@p128",
+          "SRC-212@p131",
+          "SRC-206@imip"
+        ],
+        "counterevidence": "IEA figures are national-scale model estimates (not plant-metered audits for Morowali or Weda Bay individually), process/use shares overlap, and Indonesia's HPAL shift on limonite ores alters future coal intensity relative to RKEF.",
+        "uncertainty": "Exact metered captive coal burn per smelter park and actual Indonesian royalty receipts require primary Indonesian regulatory disclosures.",
+        "revision_trigger": "Release of plant-metered Indonesian industrial-park emissions audits or revised IEA Coal 2027 figures.",
+        "superseded_by": "",
+        "run_ref": "AST-W3|CAP-W3-029",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "independent_root_sources": [
+          "SRC-206",
+          "SRC-212"
+        ],
+        "independent_root_count": 2
+      }
+    },
+    {
       "id": "CTY-001",
       "type": "country",
       "label": "United States",
@@ -12378,7 +12689,7 @@
         "why_it_matters": "Held out of canonical graph after returning HTTP 403 with zero independent search corroboration in Clash Gate 1.",
         "needed_record": "Full rendered FOI portal records for BCDA requests 462421872795 (June 2026) and 705314438995 (Aug-Sept 2026).",
         "custodian": "eFOI Portal (foi.gov.ph)|BCDA FOI Receiving Officer",
-        "access_blocker": "HTTP 403 on programmatic fetch; held pending owner browser verification.",
+        "access_blocker": "foi.gov.ph returned HTTP 403 on programmatic fetch and was confirmed in portal maintenance via owner browser check on 2026-12-24; zero independent corroborating hits.",
         "last_checked": "2026-12-24",
         "status": "blocked",
         "related_ids": [
@@ -12546,15 +12857,15 @@
     {
       "id": "QST-015",
       "type": "open_question",
-      "label": "What are the exact NCIP docket/spatial overlap of Aeta Hungey's pending CADT application against DOC-001/HB 11758, the full text of NCIP AO 3 s.2026, and the findings of BCDA's Nov 2026 thumbprint quitclaim audit?",
+      "label": "What is the verified §132 publication/ONAR effectivity status of NCIP AO No. 3 s. 2026 (DOC-029), the NCIP Region III spatial overlap between Annex A/HB 11758 and the 30-year pending Aeta Hungey CADT, and the official audit result of November 2026 alleged thumbprint quitclaims?",
       "attributes": {
         "question_id": "QST-015",
-        "question": "What are the exact NCIP docket/spatial overlap of Aeta Hungey's pending CADT application against DOC-001/HB 11758, the full text of NCIP AO 3 s.2026, and the findings of BCDA's Nov 2026 thumbprint quitclaim audit?",
+        "question": "What is the verified §132 publication/ONAR effectivity status of NCIP AO No. 3 s. 2026 (DOC-029), the NCIP Region III spatial overlap between Annex A/HB 11758 and the 30-year pending Aeta Hungey CADT, and the official audit result of November 2026 alleged thumbprint quitclaims?",
         "topic": "communities",
         "why_it_matters": "Determines whether IPRA §59 bars leasing the proposed parcel and whether community consent was bypassed or coerced.",
-        "needed_record": "NCIP Region III CADT docket & GIS overlay, official PDF of NCIP AO 3 s.2026, and BCDA/Palace thumbprint audit report.",
+        "needed_record": "Newspaper/Official Gazette publication & UP Law Center ONAR registration receipt for NCIP AO 3 s. 2026; NCIP Region III docket, certified claims overlay against Annex A and HB 11758 polygon, and any §34 order or FBI file; BCDA/Palace authentication & audit report on alleged Nov 2026 quitclaims.",
         "custodian": "NCIP / BCDA / Office of the President",
-        "access_blocker": "ncip.gov.ph WAF 403 (CAP-012); audit report unreleased.",
+        "access_blocker": "Full text of NCIP AO 3 s. 2026 archived as DOC-029 (CAP-012 resolved), but §132 publication/ONAR proof, Region III spatial overlay, and BCDA/Palace quitclaim audit records remain unpublished.",
         "last_checked": "2026-12-24",
         "status": "open",
         "related_ids": [
@@ -12562,7 +12873,8 @@
           "EVT-054",
           "EVT-055",
           "CLM-023",
-          "STK-011"
+          "STK-011",
+          "DOC-029"
         ]
       }
     },
@@ -13588,6 +13900,88 @@
       "verified_by": "astra-high",
       "last_verified": "2026-12-24",
       "notes": "Verbal zero-data-center assurances conflict with filed HB 11758 §24(c) AI/HPC data-center eligibility."
+    },
+    {
+      "id": "EDG-061",
+      "source": "ENT-008",
+      "target": "DOC-029",
+      "relation": "SIGNED",
+      "certainty": "verified",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "SRC-209"
+      ],
+      "locator": "DOC-029#p66",
+      "run_ref": "CAP-012",
+      "verified_by": "astra-high|neon-high",
+      "last_verified": "2026-12-24",
+      "notes": "NCIP Commission en banc approved AO No. 3, s. 2026 on May 4, 2026 via CEB Resolution No. 2026-10-05-026 (publication/ONAR effectivity unverified)."
+    },
+    {
+      "id": "EDG-062",
+      "source": "DOC-029",
+      "target": "PRJ-001",
+      "relation": "REGULATES",
+      "certainty": "indirect",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "SRC-209"
+      ],
+      "locator": "DOC-029#p20",
+      "run_ref": "CAP-012",
+      "verified_by": "astra-high|neon-high",
+      "last_verified": "2026-12-24",
+      "notes": "Applies to PRJ-001 once §132 effectivity and ancestral-domain overlap/claims are verified under QST-015; §42 routes commercial/PPP/impact GOCC projects to Category A/B FPIC."
+    },
+    {
+      "id": "EDG-063",
+      "source": "DOC-029",
+      "target": "DOC-008",
+      "relation": "CONTRADICTS",
+      "certainty": "documented_proposal",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "SRC-209",
+        "SRC-008"
+      ],
+      "locator": "DOC-029#p15|DOC-008#p12",
+      "run_ref": "CAP-012",
+      "verified_by": "astra-high|neon-high",
+      "last_verified": "2026-12-24",
+      "notes": "NCIP AO 3 §36 mandates FBI checks on existing AD claims and §§51/56 set formal consensus clocks, creating unresolved statutory friction with HB 11758 §13's omission of pending CADT exclusions and §16's 15-day overlap / no-limit language."
+    },
+    {
+      "id": "EDG-064",
+      "source": "CLM-058",
+      "target": "DOC-030",
+      "relation": "DERIVED_FROM",
+      "certainty": "verified",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "SRC-210"
+      ],
+      "locator": "DOC-030#p3",
+      "run_ref": "CAP-013",
+      "verified_by": "astra-high|neon-high",
+      "last_verified": "2026-12-24",
+      "notes": "FX and macro fiscal indicators verified directly from archived Dec 23, 2026 BSP SEFI PDF."
+    },
+    {
+      "id": "EDG-065",
+      "source": "CLM-059",
+      "target": "CLM-056",
+      "relation": "COMPARABLE_TO",
+      "certainty": "verified",
+      "as_of": "2026-12-24",
+      "source_ids": [
+        "SRC-212",
+        "SRC-206"
+      ],
+      "locator": "SRC-212@p125|SRC-206@imip",
+      "run_ref": "AST-W3|CAP-W3-029",
+      "verified_by": "astra-high|neon-high",
+      "last_verified": "2026-12-24",
+      "notes": "IEA Coal 2026 national Indonesia nickel-coal estimates (12 Mt -> 71 Mt; 2.4 -> ~16.2 GW) complement plant-level CREA/GEM IMIP captive-coal data."
     }
   ],
   "tables": {
@@ -17333,8 +17727,98 @@
         "upstream_id": "",
         "local_pdf_path": "",
         "sha256": "",
-        "limitations": "run_ref=AST-W3, verified_by=neon-high; documents closure-guarantee continuity gap on title transfer; paired with Western Australia MRF (SRC-209) & DENR 2010 Clark/Subic POPs demo.",
+        "limitations": "run_ref=AST-W3, verified_by=neon-high; documents closure-guarantee continuity gap on title transfer; paired with Western Australia MRF (AST-W3-SRC-078) & DENR 2010 Clark/Subic POPs demo.",
         "root_source_id": "SRC-208"
+      },
+      {
+        "source_id": "SRC-209",
+        "title": "NCIP Administrative Order No. 3, Series of 2026 — The 2026 Guidelines on Free and Prior Informed Consent and Related Processes (with CEB Resolution No. 2026-10-05-026)",
+        "author": "National Commission on Indigenous Peoples (NCIP)",
+        "publisher": "NCIP",
+        "url": "https://ncip.gov.ph/wp-content/uploads/2026/11/redacted_NCIP-AO.-3-Series-of-2026-otherwise-known-as-the-2026-Guidelines-on-Free-and-Prior-Informed-Consent-and-Related-Processes-Copy.pdf",
+        "archive_url": "",
+        "published_at": "2026-09-28",
+        "accessed_at": "2026-12-24",
+        "source_type": "official_document",
+        "verification_status": "primary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "documents/pdfs/DOC-029-2026-09-28-ncip-ao-3-2026-fpic-guidelines.pdf",
+        "sha256": "25c3a338df53237b4f701c86e8f6ba88201992e7d55a0890553bce88a5a57322",
+        "limitations": "run_ref=CAP-012, verified_by=astra-high|neon-high; approved 2026-05-04 per scanned pp. 67-68 (CEB Resolution No. 2026-10-05-026, Series of 2026) and indexed 2026-09-28 on ncip.gov.ph; §132 newspaper/OG publication and UP Law Center ONAR registration dates remain unverified (claimed Oct 14 effectivity unconfirmed).",
+        "root_source_id": "SRC-209"
+      },
+      {
+        "source_id": "SRC-210",
+        "title": "Bangko Sentral ng Pilipinas (BSP) — Philippines Selected Economic and Financial Indicators (SEFI, Dec 23, 2026 Edition)",
+        "author": "Bangko Sentral ng Pilipinas (BSP)",
+        "publisher": "BSP",
+        "url": "https://www.bsp.gov.ph/statistics/keystat/sefi.pdf",
+        "archive_url": "",
+        "published_at": "2026-12-23",
+        "accessed_at": "2026-12-24",
+        "source_type": "dataset",
+        "verification_status": "primary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "documents/pdfs/DOC-030-2026-12-23-bsp-sefi.pdf",
+        "sha256": "d90586ddd23569316a0ee6c5a7da565e0655771f5bef45eda373fa40ef203ac9",
+        "limitations": "run_ref=CAP-013, verified_by=astra-high|neon-high; rolling SEFI URL archived 2026-12-23 edition; confirms 1-22 Dec 2026 avg P64.057/US$ & 2026 macro indicators with exact preliminary (p) tags; May 2026 and Dec 1-17 sub-windows absent from SEFI.",
+        "root_source_id": "SRC-210"
+      },
+      {
+        "source_id": "SRC-211",
+        "title": "Philippine Statistics Authority (PSA) — 2024 Costs and Returns of Palay Production (Release No. 2025-245)",
+        "author": "Philippine Statistics Authority (PSA)",
+        "publisher": "PSA",
+        "url": "https://psa.gov.ph/content/2024-costs-and-returns-palay-production",
+        "archive_url": "",
+        "published_at": "2025-07-15",
+        "accessed_at": "2026-12-24",
+        "source_type": "dataset",
+        "verification_status": "primary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "",
+        "sha256": "",
+        "limitations": "run_ref=CAP-014, verified_by=astra-high|neon-high; narrative release captured verbatim in runs/intake/owner-captures/CAP-014-psa-palay-2024.txt (P14.52/kg, P59,695/ha cost, P36,211/ha national net returns, P58,932/ha Central Luzon, P53,407/ha Ilocos); regional benchmark cannot establish Capas parcel income or buyout adequacy.",
+        "root_source_id": "SRC-211"
+      },
+      {
+        "source_id": "SRC-212",
+        "title": "IEA Coal 2026 (Analysis and Forecast to 2031) — Nickel-Linked Coal Consumption in Indonesia (pp. 125-131, CC BY 4.0)",
+        "author": "International Energy Agency (IEA)",
+        "publisher": "IEA",
+        "url": "https://www.iea.org/reports/coal-2026/nickel-linked-coal-consumption-in-indonesia",
+        "archive_url": "",
+        "published_at": "2026",
+        "accessed_at": "2026-12-24",
+        "source_type": "think_tank",
+        "verification_status": "verified_secondary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "",
+        "sha256": "",
+        "limitations": "run_ref=AST-W3|CAP-W3-029, verified_by=astra-high|neon-high; CC BY 4.0 chapter pp. 125-131 extracted verbatim in runs/intake/owner-captures/CAP-W3-029-iea-coal-2026-indonesia-nickel.txt (parent PDF not committed); IEA national model estimates (12 Mt 2019 -> 71 Mt 2025; 2.4 GW -> ~16.2 GW captive coal), not plant-metered or Indonesian statutory text.",
+        "root_source_id": "SRC-212"
+      },
+      {
+        "source_id": "SRC-213",
+        "title": "Business & Human Rights Resource Centre — Indonesia Weda Bay Industrial Park (IWIP) Project Profile (Updated Sept 4, 2026)",
+        "author": "Business & Human Rights Resource Centre",
+        "publisher": "BHRRC",
+        "url": "https://www.business-humanrights.org/en/latest-news/indonesia-weda-bay-industrial-park-iwip/",
+        "archive_url": "",
+        "published_at": "2026-09-04",
+        "accessed_at": "2026-12-24",
+        "source_type": "advocacy_report",
+        "verification_status": "verified_secondary",
+        "language": "en",
+        "upstream_id": "",
+        "local_pdf_path": "",
+        "sha256": "",
+        "limitations": "run_ref=CAP-W3-106, verified_by=astra-high|neon-high; profile & Feb 9, 2026 article listing captured in runs/intake/owner-captures/CAP-W3-106-bhrrc-iwip.txt; separate Feb 9 labor-rights article body and underlying Finnwatch report remain on hold (partial W/C).",
+        "root_source_id": "SRC-213"
       }
     ],
     "entities": [
@@ -17872,6 +18356,21 @@
         "last_verified": "2026-12-24",
         "source_ids": [
           "SRC-137"
+        ]
+      },
+      {
+        "entity_id": "ENT-034",
+        "name": "Bangko Sentral ng Pilipinas (BSP)",
+        "entity_type": "government_agency",
+        "jurisdiction": "Philippines",
+        "role_summary": "Central bank of the Philippines publishing official PHP/USD FX rates, monetary policy decisions (5.75% Target RRP eff. Dec 18, 2026), and Selected Economic and Financial Indicators (SEFI).",
+        "aliases": "BSP|Central Bank of the Philippines",
+        "as_of": "2026-12-24",
+        "run_ref": "CAP-013",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "source_ids": [
+          "SRC-210"
         ]
       }
     ],
@@ -18558,6 +19057,54 @@
         "last_verified": "2026-12-24",
         "source_ids": [
           "SRC-128"
+        ]
+      },
+      {
+        "document_id": "DOC-029",
+        "title": "NCIP Administrative Order No. 3, Series of 2026 — The 2026 Guidelines on Free and Prior Informed Consent and Related Processes (CEB Resolution No. 2026-10-05-026)",
+        "issuer_entity_id": "ENT-008",
+        "parties": "ENT-008",
+        "document_date": "2026-05-04",
+        "effective_date": "",
+        "stage": "signed",
+        "legal_force": "administrative_order",
+        "clause_index": "§§3-8 CP/CNO/FPIC/precautionary|§§17,124 no auto-renewal|§20(5) coordinates & KML|§24(6) multi-AD bar|§§34-37 CNO & FBI on AD claims|§§39(A)(5),42 GOCC non-commercial C vs PPP/impact A/B|§§51-56 consensus & deemed denial|§59 admin matter-of-course CP|§§85-93 benefits, non-substitution & cash bond|§99 blacklisting|§103 dispute trust account|§§104,107 prohibited acts|§126 excluded areas|§§129-132 transitory, repeal & effectivity",
+        "obligations": "Restricts GOCC/GAA Category C treatment to non-commercial projects (§42); routes PPP, natural-resource use, or significant/irreversible/displacement projects to Category A or B FPIC; requires coordinates/KML up front (§20(5)), FBI checks on existing AD claims (§36), pre-build cash performance bond (§92), NCIP dispute trust account (§103), and bars clandestine individual negotiations (§104(e)); accelerates admin CP issuance after complete signed-MOA FPIC report (§59).",
+        "money_terms": "Negotiated benefit/profit share from AD natural resources plus damage compensation (§85); mandatory economic renegotiation clause (§86(m)); benefits non-substitutable for statutory duties (§88); pre-build cash performance bond in NCIP Regional Trust Account returned on decommissioning or MOA termination, whichever comes first (§92); earmarked trust account during disputes (§103).",
+        "missing_items": "Dated proof of §132 newspaper/Official Gazette publication and UP Law Center ONAR registration (claimed Oct 14 effectivity unverified); approved §128 standardized templates; Region III spatial overlay against Annex A / HB 11758.",
+        "supersedes_doc_id": "",
+        "local_pdf_path": "documents/pdfs/DOC-029-2026-09-28-ncip-ao-3-2026-fpic-guidelines.pdf",
+        "local_text_path": "documents/text/DOC-029-2026-09-28-ncip-ao-3-2026-fpic-guidelines.txt",
+        "sha256": "25c3a338df53237b4f701c86e8f6ba88201992e7d55a0890553bce88a5a57322",
+        "run_ref": "CAP-012",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "source_ids": [
+          "SRC-209"
+        ]
+      },
+      {
+        "document_id": "DOC-030",
+        "title": "BSP Philippines Selected Economic and Financial Indicators (SEFI, Dec 23, 2026 Edition)",
+        "issuer_entity_id": "ENT-034",
+        "parties": "ENT-034",
+        "document_date": "2026-12-23",
+        "effective_date": "2026-12-23",
+        "stage": "measured_outcome",
+        "legal_force": "official_statistical_release",
+        "clause_index": "p1 I.C Q1-Q3 GDP 2.5%|p3 I.O Oct unemp 5.7%p|p3 II.A Jan-Nov CPI 5.8%/6.1%|p3 IV.A FX 1-22 Dec P64.057|p4 IV.I Jan-Sep Net FDI $5,399m p|p4 IV.L End-Nov GIR $100,517m|p4 IV.M End-Sep Ext Debt $157,815m|p6 VII.A.5 Dec 17 RRP 5.75%|p8 X.A End-Oct NG Debt P19,955B",
+        "obligations": "Official central-bank macroeconomic and exchange-rate statistical release (no project obligations).",
+        "money_terms": "1-22 Dec 2026 FX avg P64.057/US$ (end-Dec 22 P64.206; Jan-Nov 2026 P61.093; 2025 P57.505; 2024 P57.291); Monetary Board Target RRP hiked +25 bps on Dec 17 to 5.75% eff. Dec 18, 2026; End-Oct NG debt P19,955B (P13,378B domestic + P6,577B external).",
+        "missing_items": "May 2026 monthly average and Dec 1-17 sub-window FX cells (require separate BSP Table 13 monthly/daily series); fourth decimal places on annual FX.",
+        "supersedes_doc_id": "",
+        "local_pdf_path": "documents/pdfs/DOC-030-2026-12-23-bsp-sefi.pdf",
+        "local_text_path": "documents/text/DOC-030-2026-12-23-bsp-sefi.txt",
+        "sha256": "d90586ddd23569316a0ee6c5a7da565e0655771f5bef45eda373fa40ef203ac9",
+        "run_ref": "CAP-013",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "source_ids": [
+          "SRC-210"
         ]
       }
     ],
@@ -22236,6 +22783,109 @@
           "SRC-208"
         ],
         "independent_root_count": 3
+      },
+      {
+        "claim_id": "CLM-057",
+        "claim": "NCIP Administrative Order No. 3, Series of 2026 (approved May 4, 2026 via CEB Resolution No. 2026-10-05-026; §132 publication/ONAR effectivity unverified) limits GOCC/GAA Category C processing strictly to non-commercial projects (§42), routes PPP, resource-use, displacement, or significant/irreversible-impact projects to Category A/B FPIC (§§39(A)(5), 42), requires upfront coordinates/KML (§20(5)), FBI checks on existing AD claims (§36), pre-build cash performance bonds (§92), and dispute trust accounts (§103), bans clandestine individual negotiations (§104(e)), and introduces administrative matter-of-course CP issuance after a complete signed-MOA FPIC report (§59).",
+        "topic": "indigenous_rights",
+        "place": "Philippines / New Clark City",
+        "as_of": "2026-12-24",
+        "evidence_type": "verified_fact",
+        "verdict": "supported",
+        "confidence": "high",
+        "origin_source_id": "SRC-209",
+        "first_seen": "2026-05-04",
+        "source_ids": [
+          "SRC-209",
+          "SRC-057"
+        ],
+        "locators": [
+          "DOC-029#p15",
+          "DOC-029#p20",
+          "DOC-029#p29",
+          "DOC-029#p50",
+          "DOC-029#p56",
+          "DOC-029#p66"
+        ],
+        "counterevidence": "AO §59 accelerates administrative issuance only after a complete FPIC report containing a signed, validated community MOA (expiry without signed MOA is deemed denial under §56); §92 returns unused cash bond upon completed decommissioning or MOA termination, whichever comes first, creating a potential early-termination closure gap; §34 allows dispensing with on-site FBI on sufficient records.",
+        "uncertainty": "Dated proof of §132 newspaper/Official Gazette publication and UP Law Center ONAR registration (claimed Oct 14, 2026 effectivity) remains unverified, and no Clark application, overlap finding, or Nov 2026 violation is established by the order's text.",
+        "revision_trigger": "Official Gazette/newspaper publication and ONAR registration proof for NCIP AO 3 s. 2026, plus NCIP Region III docket and Annex A overlap records (QST-015).",
+        "superseded_by": "",
+        "run_ref": "CAP-012",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "independent_root_sources": [
+          "SRC-057",
+          "SRC-209"
+        ],
+        "independent_root_count": 2
+      },
+      {
+        "claim_id": "CLM-058",
+        "claim": "BSP's December 23, 2026 official SEFI release (DOC-030) verifies PHP/USD period averages of P64.057 (1-22 Dec 2026; end-Dec 22 P64.206), P61.093 (Jan-Nov 2026), P57.505 (2025), and P57.291 (2024), alongside late-2026 macroeconomic strain: 2.5% Q1-Q3 real GDP growth (vs 4.9% in 2025), 5.8% Jan-Nov headline inflation (6.1% AONCR), a Dec 17 Monetary Board hike to 5.75% Target RRP (eff. Dec 18), 5.7%p Oct unemployment, US$5,399m p Jan-Sep Net FDI (vs US$6,019m p), US$100,517m end-Nov GIR, US$157,815m end-Sep external debt, and P19,955B end-Oct National Government debt.",
+        "topic": "finance",
+        "place": "Philippines",
+        "as_of": "2026-12-24",
+        "evidence_type": "verified_fact",
+        "verdict": "supported",
+        "confidence": "high",
+        "origin_source_id": "SRC-210",
+        "first_seen": "2026-12-23",
+        "source_ids": [
+          "SRC-210"
+        ],
+        "locators": [
+          "DOC-030#p1",
+          "DOC-030#p3",
+          "DOC-030#p4",
+          "DOC-030#p6",
+          "DOC-030#p8"
+        ],
+        "counterevidence": "BSP's SEFI prints annual FX to 3 decimals and omits standalone May 2026 and Dec 1-17 FX sub-windows used in power_model.py (Dec 1-17 P64.029 vs Dec 1-22 P64.057 yields the same US$0.1046/kWh at 4 decimals); several 2026 figures carry BSP preliminary (p) flags.",
+        "uncertainty": "Full-year 2026 GDP, Q4 FDI, and year-end debt/FX figures remain subject to official 2027 revisions.",
+        "revision_trigger": "Release of BSP's Q1 2027 SEFI and full-year 2026 PSA national accounts.",
+        "superseded_by": "",
+        "run_ref": "CAP-013",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "independent_root_sources": [
+          "SRC-210"
+        ],
+        "independent_root_count": 1
+      },
+      {
+        "claim_id": "CLM-059",
+        "claim": "IEA's Coal 2026 chapter (SRC-212, CC BY 4.0 pp. 125-131) estimates Indonesia's primary nickel-sector coal consumption rose nearly sixfold from 12 Mt (2019) to 71 Mt (2025) — 95% in RKEF operations and over 60% in off-grid captive power — while dedicated captive coal capacity rose from 2.4 GW (2019) to ~16.2 GW (2026) and every 1% saprolite ore-grade decline increases RKEF coal use by an estimated 8% at 100% coal power.",
+        "topic": "geopolitics",
+        "place": "Indonesia",
+        "as_of": "2026-12-24",
+        "evidence_type": "independent_estimate",
+        "verdict": "supported",
+        "confidence": "high",
+        "origin_source_id": "SRC-212",
+        "first_seen": "2026",
+        "source_ids": [
+          "SRC-212",
+          "SRC-206"
+        ],
+        "locators": [
+          "SRC-212@p125",
+          "SRC-212@p128",
+          "SRC-212@p131",
+          "SRC-206@imip"
+        ],
+        "counterevidence": "IEA figures are national-scale model estimates (not plant-metered audits for Morowali or Weda Bay individually), process/use shares overlap, and Indonesia's HPAL shift on limonite ores alters future coal intensity relative to RKEF.",
+        "uncertainty": "Exact metered captive coal burn per smelter park and actual Indonesian royalty receipts require primary Indonesian regulatory disclosures.",
+        "revision_trigger": "Release of plant-metered Indonesian industrial-park emissions audits or revised IEA Coal 2027 figures.",
+        "superseded_by": "",
+        "run_ref": "AST-W3|CAP-W3-029",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "independent_root_sources": [
+          "SRC-206",
+          "SRC-212"
+        ],
+        "independent_root_count": 2
       }
     ],
     "countries": [
@@ -23593,7 +24243,7 @@
         "why_it_matters": "Held out of canonical graph after returning HTTP 403 with zero independent search corroboration in Clash Gate 1.",
         "needed_record": "Full rendered FOI portal records for BCDA requests 462421872795 (June 2026) and 705314438995 (Aug-Sept 2026).",
         "custodian": "eFOI Portal (foi.gov.ph)|BCDA FOI Receiving Officer",
-        "access_blocker": "HTTP 403 on programmatic fetch; held pending owner browser verification.",
+        "access_blocker": "foi.gov.ph returned HTTP 403 on programmatic fetch and was confirmed in portal maintenance via owner browser check on 2026-12-24; zero independent corroborating hits.",
         "last_checked": "2026-12-24",
         "status": "blocked",
         "related_ids": [
@@ -23724,12 +24374,12 @@
       },
       {
         "question_id": "QST-015",
-        "question": "What are the exact NCIP docket/spatial overlap of Aeta Hungey's pending CADT application against DOC-001/HB 11758, the full text of NCIP AO 3 s.2026, and the findings of BCDA's Nov 2026 thumbprint quitclaim audit?",
+        "question": "What is the verified §132 publication/ONAR effectivity status of NCIP AO No. 3 s. 2026 (DOC-029), the NCIP Region III spatial overlap between Annex A/HB 11758 and the 30-year pending Aeta Hungey CADT, and the official audit result of November 2026 alleged thumbprint quitclaims?",
         "topic": "communities",
         "why_it_matters": "Determines whether IPRA §59 bars leasing the proposed parcel and whether community consent was bypassed or coerced.",
-        "needed_record": "NCIP Region III CADT docket & GIS overlay, official PDF of NCIP AO 3 s.2026, and BCDA/Palace thumbprint audit report.",
+        "needed_record": "Newspaper/Official Gazette publication & UP Law Center ONAR registration receipt for NCIP AO 3 s. 2026; NCIP Region III docket, certified claims overlay against Annex A and HB 11758 polygon, and any §34 order or FBI file; BCDA/Palace authentication & audit report on alleged Nov 2026 quitclaims.",
         "custodian": "NCIP / BCDA / Office of the President",
-        "access_blocker": "ncip.gov.ph WAF 403 (CAP-012); audit report unreleased.",
+        "access_blocker": "Full text of NCIP AO 3 s. 2026 archived as DOC-029 (CAP-012 resolved), but §132 publication/ONAR proof, Region III spatial overlay, and BCDA/Palace quitclaim audit records remain unpublished.",
         "last_checked": "2026-12-24",
         "status": "open",
         "related_ids": [
@@ -23737,7 +24387,8 @@
           "EVT-054",
           "EVT-055",
           "CLM-023",
-          "STK-011"
+          "STK-011",
+          "DOC-029"
         ]
       },
       {
@@ -24757,6 +25408,88 @@
         "verified_by": "astra-high",
         "last_verified": "2026-12-24",
         "notes": "Verbal zero-data-center assurances conflict with filed HB 11758 §24(c) AI/HPC data-center eligibility."
+      },
+      {
+        "edge_id": "EDG-061",
+        "from_id": "ENT-008",
+        "relation": "SIGNED",
+        "to_id": "DOC-029",
+        "certainty": "verified",
+        "as_of": "2026-12-24",
+        "source_ids": [
+          "SRC-209"
+        ],
+        "locator": "DOC-029#p66",
+        "run_ref": "CAP-012",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "notes": "NCIP Commission en banc approved AO No. 3, s. 2026 on May 4, 2026 via CEB Resolution No. 2026-10-05-026 (publication/ONAR effectivity unverified)."
+      },
+      {
+        "edge_id": "EDG-062",
+        "from_id": "DOC-029",
+        "relation": "REGULATES",
+        "to_id": "PRJ-001",
+        "certainty": "indirect",
+        "as_of": "2026-12-24",
+        "source_ids": [
+          "SRC-209"
+        ],
+        "locator": "DOC-029#p20",
+        "run_ref": "CAP-012",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "notes": "Applies to PRJ-001 once §132 effectivity and ancestral-domain overlap/claims are verified under QST-015; §42 routes commercial/PPP/impact GOCC projects to Category A/B FPIC."
+      },
+      {
+        "edge_id": "EDG-063",
+        "from_id": "DOC-029",
+        "relation": "CONTRADICTS",
+        "to_id": "DOC-008",
+        "certainty": "documented_proposal",
+        "as_of": "2026-12-24",
+        "source_ids": [
+          "SRC-209",
+          "SRC-008"
+        ],
+        "locator": "DOC-029#p15|DOC-008#p12",
+        "run_ref": "CAP-012",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "notes": "NCIP AO 3 §36 mandates FBI checks on existing AD claims and §§51/56 set formal consensus clocks, creating unresolved statutory friction with HB 11758 §13's omission of pending CADT exclusions and §16's 15-day overlap / no-limit language."
+      },
+      {
+        "edge_id": "EDG-064",
+        "from_id": "CLM-058",
+        "relation": "DERIVED_FROM",
+        "to_id": "DOC-030",
+        "certainty": "verified",
+        "as_of": "2026-12-24",
+        "source_ids": [
+          "SRC-210"
+        ],
+        "locator": "DOC-030#p3",
+        "run_ref": "CAP-013",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "notes": "FX and macro fiscal indicators verified directly from archived Dec 23, 2026 BSP SEFI PDF."
+      },
+      {
+        "edge_id": "EDG-065",
+        "from_id": "CLM-059",
+        "relation": "COMPARABLE_TO",
+        "to_id": "CLM-056",
+        "certainty": "verified",
+        "as_of": "2026-12-24",
+        "source_ids": [
+          "SRC-212",
+          "SRC-206"
+        ],
+        "locator": "SRC-212@p125|SRC-206@imip",
+        "run_ref": "AST-W3|CAP-W3-029",
+        "verified_by": "astra-high|neon-high",
+        "last_verified": "2026-12-24",
+        "notes": "IEA Coal 2026 national Indonesia nickel-coal estimates (12 Mt -> 71 Mt; 2.4 -> ~16.2 GW) complement plant-level CREA/GEM IMIP captive-coal data."
       }
     ]
   }

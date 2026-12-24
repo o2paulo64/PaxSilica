@@ -12,7 +12,7 @@ Every serious argument over **Pax Silica** in the Philippines boils down to one 
 
 Public debate in 2026 quickly fractured into two caricatures. One side treated a non-binding diplomatic declaration and a four-page letter as a guaranteed `$40B–$70B`, `190,000`-job industrial miracle. The other side treated the same exchange as a secret treaty ceding `4,000 acres` permanently for free to build a U.S. military base and displace `35,000` residents overnight.
 
-Reading the actual primary documents — 13 archived public official PDFs ([`documents/pdfs/`](../../documents/pdfs/)), three verbatim Malacañang and Foreign Service Institute captures ([`runs/intake/owner-captures/`](../../runs/intake/owner-captures/)), and 208 cross-family verified primary and secondary sources ([`graph/sources.csv`](../../graph/sources.csv)) — reveals a far stranger and more actionable reality.
+Reading the actual primary documents — 15 archived public official PDFs ([`documents/pdfs/`](../../documents/pdfs/)), six verified official and institutional text captures ([`runs/intake/owner-captures/`](../../runs/intake/owner-captures/)), and 213 cross-family verified primary and secondary sources ([`graph/sources.csv`](../../graph/sources.csv)) — reveals a far stranger and more actionable reality.
 
 As of **December 24, 2026**:
 - **At the diplomatic level**, the Philippines signed two non-binding political statements (the **Pax Silica Declaration** on April 16 and the **AI Opportunity Partnership** on June 25), but is **absent** from the 10-nation operational **San Francisco Declaration** (November 15).

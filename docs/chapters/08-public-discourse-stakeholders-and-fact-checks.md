@@ -1,6 +1,6 @@
 # Chapter 8 — Public Discourse, Stakeholder Steelmen & Viral Fact-Checks
 
-**Evidence cutoff:** `2026-12-24` (`Asia/Manila`, `UTC+8`) · **Cross-family verified:** `astra-high | neon-high` ([Clash Gate 4 Audit](../../clash/wave4-astra-audits-neon.md) · [Disputes `DSP-023`–`DSP-027`](../../clash/disputes.csv) · [Claim Ledger `CLM-001`–`CLM-056`](../../graph/claims.csv))
+**Evidence cutoff:** `2026-12-24` (`Asia/Manila`, `UTC+8`) · **Cross-family verified:** `astra-high | neon-high` ([Clash Gate 4 Audit](../../clash/wave4-astra-audits-neon.md) · [Disputes `DSP-023`–`DSP-027`](../../clash/disputes.csv) · [Claim Ledger `CLM-001`–`CLM-059`](../../graph/claims.csv))
 
 ---
 
@@ -34,7 +34,7 @@
 
 ## 2. Viral & High-Profile Claim Verification Ledger (`CLM-039`–`CLM-051`)
 
-*(Complements `CLM-001`–`CLM-038` and international benchmark claims `CLM-052`–`CLM-056` in [`graph/claims.csv`](../../graph/claims.csv); all 56 canonical claims are searchable in the interactive explorer in [`site/`](../../site/).)*
+*(Complements `CLM-001`–`CLM-038`, international benchmark claims `CLM-052`–`CLM-056`, and post-Wave 5 primary-capture claims `CLM-057`–`CLM-059` in [`graph/claims.csv`](../../graph/claims.csv); all 59 canonical claims are searchable in the interactive explorer in [`site/`](../../site/).)*
 
 | Claim ID | Viral / Public Claim | Verdict | Confidence | Key Cross-Verified Boundary |
 | :--- | :--- | :--- | :--- | :--- |

@@ -1,7 +1,7 @@
 # Pax Silica in the Philippines — Current Status Dashboard
 
 **Last Verified Cutoff:** `2026-12-24` (`Asia/Manila`, `UTC+8`)  
-**Canonical Data Snapshot:** [`graph/graph.json`](../graph/graph.json) (`482` nodes, `60` edges, `208` verified sources, `56` reconciled claims, `13` archived primary official PDFs in [`documents/pdfs/`](../documents/pdfs/), `3` verbatim Palace/FSI captures, `28` reconciled disputes in [`clash/disputes.csv`](../clash/disputes.csv), `21/21` unit tests passing)
+**Canonical Data Snapshot:** [`graph/graph.json`](../graph/graph.json) (`493` nodes, `65` edges, `213` verified sources, `59` reconciled claims, `15` archived primary official PDFs in [`documents/pdfs/`](../documents/pdfs/), `6` verified text captures, `28` reconciled disputes in [`clash/disputes.csv`](../clash/disputes.csv), `21/21` unit tests passing)
 
 ---
 

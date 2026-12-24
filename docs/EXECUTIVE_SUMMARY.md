@@ -1,6 +1,6 @@
 # Executive Summary — Pax Silica in the Philippines
 
-**Evidence cutoff:** `2026-12-24` (`Asia/Manila`, `UTC+8`) · **Verification standard:** Multi-model blind research + cross-family adversarial audits (`astra-high ↔ neon-high`) across `208` verified sources, `13` archived primary official PDFs, `3` verbatim Palace/FSI captures, `4` offline Python models (`21/21` unit tests), `56` fact-checked claims, and `28` reconciled disputes.
+**Evidence cutoff:** `2026-12-24` (`Asia/Manila`, `UTC+8`) · **Verification standard:** Multi-model blind research + cross-family adversarial audits (`astra-high ↔ neon-high`) across `213` verified sources, `15` archived primary official PDFs, `6` verified text captures (Palace/FSI/PSA/IEA/BHRRC), `4` offline Python models (`21/21` unit tests), `59` fact-checked claims, and `28` reconciled disputes.
 
 ---
 

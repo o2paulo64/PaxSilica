@@ -1,0 +1,903 @@
+     PHILIPPINES
+     SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                                  23-Dec-26
+
+             Item                                                              2021       2022        2023          2024        2025         2025         2026
+
+
+                                                 1
+I.   OUTPUT, EMPLOYMENT AND WAGES                                                                                                                   Q1 - Q3
+
+
+     A. GNI (constant 2018 prices; ₱ billion)                                  19,179.4   21,075.7    23,267.7     25,050.4    26,581.4      19,302.0     19,805.3
+       annual % change                                                             1.7        9.9        10.4           7.7         6.1          6.9             2.6
+                                             2
+       (constant 2018 prices; US$ billion)                                       364.2     400.2        441.8        475.7       504.8         366.5           376.1
+
+
+     B. GNI (current prices; ₱ billion)                                        20,101.0   23,322.7    26,978.2     29,882.6    32,198.8      23,153.3     24,673.8
+       annual % change                                                             4.1       16.0        15.7         10.8          7.8          8.7             6.6
+       (current prices; US$ billion)                                             408.1      428.1      485.0         521.6       559.9        405.4           407.2
+
+
+     C. GDP (constant 2018 prices; ₱ billion)                                  18,540.1   19,945.6    21,046.4     22,249.1    23,228.6      16,846.4     17,259.7
+       annual % change                                                             5.7        7.6         5.5           5.7         4.4          4.9             2.5
+                                             2
+       (constant 2018 prices; US$ billion)                                       352.1      378.8       399.7        422.5        441.1        319.9           327.7
+
+
+     D. GDP (current prices; ₱ billion)                                        19,410.6   22,028.3    24,313.6     26,449.4    28,009.9      20,102.8     21,464.4
+       annual % change                                                             8.1        13.5       10.4          8.8          5.9          6.5             6.8
+       (current prices; US$ billion)                                             394.1     404.4        437.1        461.7       487.1         352.0          354.2
+
+
+     E. GDP by Expenditure and Net Primary Income from the Rest of the World
+        (constant 2018 prices)
+       1. Household Final Consumption Expenditure (₱ billion)                  13,455.1   14,570.3    15,377.2      16,127.6   16,855.7      12,049.7     12,382.9
+          annual % change                                                           4.2        8.3         5.5          4.9         4.5           4.8             2.8
+          % share to total GNI                                                    70.2        69.1        66.1         64.4        63.4         62.4            62.5
+          % share to total GDP                                                    72.6         73.1       73.1         72.5        72.6          71.5            71.7
+
+
+       2. Government Final Consumption Expenditure (₱ billion)                 2,842.7     2,988.6     2,998.6      3,229.2     3,499.3       2,728.6         2,912.4
+          annual % change                                                           7.2         5.1        0.3           7.7        8.4          10.8             6.7
+          % share to total GNI                                                     14.8       14.2        12.9         12.9         13.2         14.1            14.7
+          % share to total GDP                                                     15.3       15.0        14.2          14.5        15.1         16.2            16.9
+
+
+       3. Gross Capital Formation (₱ billion)                                   4051.8     4606.6      4896.7       5275.0       5186.0       3920.8          3747.3
+          annual % change                                                         20.0         13.7        6.3           7.7        -1.7            1.1          -4.4
+          (nominal % of GNI)                                                      20.4        23.3        21.1         21.0         19.3        20.5             19.4
+          % share to total GNI                                                     21.1       21.9        21.0          21.1        19.5        20.3             18.9
+          % share to total GDP                                                     21.9       23.1        23.3         23.7        22.3          23.3            21.7
+
+
+       4. Exports (₱ billion)                                                   5,129.7    5,691.9     5,767.8      5,952.2     6,442.8       4,813.7         5,271.4
+          annual % change                                                          8.0         11.0          1.3         3.2        8.2           6.6             9.5
+          % share to total GNI                                                    26.7        27.0       24.8          23.8        24.2         24.9            26.6
+          % share to total GDP                                                    27.7        28.5        27.4         26.8        27.7         28.6            30.5
+
+
+       5. Imports (₱ billion)                                                  6,939.2      7,911.9    7,993.9      8,334.9      8,755.1      6,651.6         7,109.8
+          annual % change                                                          12.8       14.0         1.0           4.3        5.0           5.6            6.9
+          % share to total GNI                                                    36.2        37.5        34.4         33.3        32.9          34.5           35.9
+          % share to total GDP                                                     37.4       39.7       38.0          37.5        37.7          39.5            41.2
+
+
+       6. Net Primary Income from the Rest of the World
+          (₱ billion)                                                            639.3      1,130.1    2,221.3      2,801.3     3,352.7       2,455.6      2,545.6
+          annual % change                                                         -51.6       76.8       96.6          26.1         19.7        22.8              3.7
+          % share to total GNI                                                      3.3        5.4         9.5          11.2        12.6         12.7            12.9
+          % share to total GDP                                                      3.4        5.7        10.6         12.6         14.4         14.6            14.7
+
+
+     F. GDP by Industry (constant 2018 prices)
+       1. Agriculture, Forestry and Fishing (₱ billion)                         1,775.2    1,783.7     1,805.2      1,778.0     1,832.9       1,304.1         1,295.6
+          annual % change                                                          -0.3        0.5         1.2          -1.5           3.1        3.9            -0.7
+          % share to total GNI                                                      9.3        8.5         7.8           7.1        6.9           6.8             6.5
+          % share to total GDP                                                     9.6         8.9         8.6          8.0         7.9           7.7             7.5
+     PHILIPPINES
+     SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                    23-Dec-26
+ page 2
+             Item                                             2021         2022         2023         2024         2025         2025             2026
+
+
+I.   OUTPUT, EMPLOYMENT AND WAGES 1 (cont'd)                                                                                          Q1 - Q3
+
+
+     F. GDP by Industry (constant 2018 prices)
+       2. Industry (₱ billion)                                 5,551.6      5,913.7      6,128.2     6,473.2       6,583.7      4,757.3          4,717.2
+          annual % change                                            8.5          6.5          3.6          5.6          1.7          2.5           -0.8
+          % share to total GNI                                   28.9          28.1         26.3        25.8          24.8        24.6             23.8
+          % share to total GDP                                   29.9         29.6          29.1         29.1         28.3        28.2              27.3
+          of which:
+            Manufacturing (₱ billion)                         3,556.4      3,729.2      3,780.9      3,920.5       4,019.8      2,863.2         2,901.4
+             annual % change                                         8.9          4.9          1.4          3.7          2.5          2.8              1.3
+            Construction (₱ billion)                           1,235.1      1,385.2      1,507.4      1,660.5      1,662.0      1,209.6           1,115.2
+             annual % change                                      10.1         12.2            8.8       10.2            0.1          2.6           -7.8
+
+
+       3. Services (₱ billion)                                 11,213.3    12,248.1      13,112.9    13,997.9      14,812.1    10,785.0         11,246.8
+          annual % change                                            5.4          9.2          7.1          6.7          5.8          6.2              4.3
+          % share to total GNI                                    58.5         58.1         56.4        55.9          55.7         55.9            56.8
+          % share to total GDP                                   60.5          61.4         62.3        62.9          63.8        64.0             65.2
+          of which:
+            Trade (₱ billion)                                  3,413.9      3,710.8      3,914.6      4,133.2      4,350.6     3,090.6          3,222.8
+             annual % change                                         4.2          8.7          5.5          5.6          5.3          5.5              4.3
+            Finance and Real Estate (₱ billion)               2,908.5      3,095.2       3,312.7     3,566.0       3,759.2     2,798.0           2,879.1
+             annual % change                                         3.8          6.4          7.0          7.6          5.4          5.5              2.9
+                                                                                                                                  Annualized
+     G. Per Capita GNI (constant 2018 prices; ₱)              174,229      189,974      207,909       221,911     233,450       235,221         237,480
+       annual % change                                               0.9       9.0             9.4          6.7          5.2          5.4              1.0
+       (current prices; ₱)                                    182,601      210,228      241,065      264,718      282,786      285,145          298,768
+       annual % change                                               3.3       15.1         14.7            9.8          6.8          6.8              4.8
+
+
+     H. Per Capita GDP (constant 2018 prices; ₱)              168,421      179,788      188,061      197,096      204,005      205,051          207,215
+       annual % change                                               4.9          6.7          4.6          4.8          3.5          3.9              1.1
+       (current prices; ₱)                                    176,329      198,561      217,255      234,305      245,997      247,468      260,402
+       annual % change                                               7.3       12.6            9.4          7.8          5.0          5.1              5.2
+
+
+     I. Per Capita GNI (constant 2018 prices; US$)              3,308        3,607        3,948        4,214         4,433       4,467            4,510
+       annual % change                                               0.9       9.0             9.4          6.7          5.2          5.4              1.0
+       (current prices; US$)                                    3,707        3,859         4,333       4,621         4,918       4,993            4,930
+       annual % change                                               4.0          4.1       12.3            6.6          6.4          6.6            -1.2
+
+
+     J. Per Capita GDP (constant 2018 prices; US$)               3,198       3,414         3,571       3,743         3,874       3,894            3,935
+       annual % change                                               4.9          6.7          4.6          4.8          3.5          3.9              1.1
+       (current prices; US$)                                    3,580        3,645        3,905        4,090        4,278         4,333           4,297
+       annual % change                                               8.1          1.8          7.1          4.7          4.6          4.9           -0.8
+
+
+     K. Per Capita GNI, PPP concept (current prices; US$) 3     9,425        11,017       12,525      13,696       14,829        14,951          15,465
+       annual % changer                                              3.6       16.9         13.7            9.4          8.3          8.1              3.4
+
+
+     L. Per Capita GDP, PPP concept (current prices; US$) 3      9,101      10,406        11,288       12,123      12,900        12,975          13,479
+       annual % changer                                              7.6       14.3            8.5          7.4          6.4          6.4              3.9
+
+
+     M. Savings Rate 4                                            19.3        20.9          24.5        25.7          26.1
+
+
+     N. Population (million persons) 5                           110.1        110.9         111.9       112.9         113.9       113.9            114.8
+       annual % change                                               0.8       0.8           0.9         0.9           0.9         0.9               0.9
+        PHILIPPINES
+        SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                                                                     23-Dec-26
+
+    page 3
+                  Item                                                           2021            2022         2023         2024         2025         2025                2026
+
+                                                          1
+I.      OUTPUT, EMPLOYMENT AND WAGES (cont'd)
+                                                                                                                                                              Oct
+                                            6                                                                                                                                      p
+        O. Unemployment Rate (%)                                                   7.8             5.4          4.4           3.8         4.2          5.0                  5.7
+
+
+        P. Wage Rates: Legislated Daily Wage Rate of                                                                                                2025
+                                                                   7
+             Non-Agricultural Workers in Metro Manila                                     Nov                                                                 Nov
+                                                                                                                                                                                   ^
+              Nominal; ₱; end-of-period                                        537.00        570.00         610.00        645.00      695.00      695.00                755.00
+                                                                                                                                                                                   ^
+              Real; ₱; end-of-period                                            495.39       488.85         505.23        518.22      545.85       546.81               563.01
+                                                                                                                                                         Jan - Oct
+                                                              8                                                                                                                    p
+        Q. Average Capacity Utilization Rate (%)                                  65.8             71.1        73.7         75.3         77.1        77.0                  78.5
+
+
+II.     PRICES
+                                                                                                                                                         Jan - Nov
+                                                                   9
+        A. Headline Inflation, Philippines (2018=100)                              3.9             5.8          6.0           3.2         1.7          1.6                  5.8
+               of which: Food and Non-Alcoholic Beverages                          4.2             5.9          7.9          4.4          1.2          1.2                  4.6
+                          Alcoholic Beverages and Tobacco                          9.7             7.9         10.7          4.6          3.8          3.8                  5.3
+                          Non-Food                                                 3.6             5.7          4.5           2.4         1.9          1.9                  6.6
+               National Capital Region (NCR) (all items; average % change)         2.8             5.1          6.2          2.6          2.4          2.5                  4.4
+               Areas Outside NCR (AONCR) (all items; average % change)             4.3             6.0          5.9           3.4         1.5          1.4                  6.1
+               Purchasing Power of the Peso                                       0.92            0.87         0.82         0.79        0.78         0.78                 0.74
+
+
+        B. Core Inflation (2018=100)                                               3.0             3.9          6.6          3.0          2.4          2.4                  4.1
+                                                                                                                                                             Q1 - Q3
+        C. GDP Deflator (% change)                                                 2.3             5.5          4.6           2.9         1.4          1.5                  4.2
+
+
+                                                                                                                                                    2025
+                                                     10
+        D. Residential Property Price Index                                                                                                                    Q3
+              annual % change                                                      4.5             11.4         7.7          8.2          4.6          1.9                  6.9
+
+
+
+III.    STOCK MARKET TRANSACTIONS                                                                                                                   2025                 2025
+                                                                                                                                                         Jan - Nov
+        A. Volume (total, million shares)                                     2,756,188      334,202        270,567       207,119     386,532       335,113             312,766
+                                                                                                                                                                                               Latest
+        B. Value (total, ₱ million)                                          2,232,520      1,788,695      1,474,788    1,494,905   1,780,766     1,646,291            1,814,855       Available Data
+                                                                                                                                                                                            22 Dec '26
+        C. Composite Index (average)                                             6,854           6,676         6,481        6,772       6,188       6,205                6,053                     5,595
+                                                                                             Dec                                                              Nov
+                                                              11
+        D. Stock Market Capitalization (₱ million)                           18,081,095   16,558,493      16,740,166   20,007,555   18,731,950   19,144,557         19,554,866
+
+                                   11, 12
+        E. Price-Earnings Ratio                                                    22.1            14.5         13.2         12.0         10.1         10.1                 9.8
+
+
+IV.     EXTERNAL SECTOR                                                                                                                                                                        Latest
+                                                                                                                                                                                       Available Data
+        A. Peso-Dollar Rate (₱/US$)                                                       Jan - Dec                                                      Jan - Nov                         1-22 Dec'26
+             (period average)                                                   49.255          54.478      55.630        57.291      57.505       57.383               61.093                 64.057
+             (% appreciation(+)/depreciation(-))                                  0.75           -9.59        -2.07        -2.90        -0.37        -0.34               -6.07
+                                                                                                                                                                                            22 Dec '26
+             (end-of-period)                                                   50.774           56.120      55.567        58.014      58.805       58.792               63.682                 64.206
+             (% appreciation(+)/depreciation(-))                                 -5.39           -9.53         1.00         -4.22       -1.35        -0.17                -7.68
+                                                                                                                                                                                          1-22 Dec '26
+             Standard Deviation (volatility)                                    1.0792          2.6219      0.7906         1.1387      1.0219      0.9835                1.6381                0.1376
+
+                                                                       13
+        B. New Effective Exchange Rate Index of the Peso                                   Jan - Nov
+             Nominal Effective Exchange Rate Index (NEERI)                                Jan - Aug
+                    Overall                                                      14.10           13.63        13.64         13.52       13.35        13.39                12.46
+                    Advanced                                                      11.55           11.51       11.48         11.45       11.25        11.27               10.68
+                    Developing                                                   22.45           21.36        21.41         21.16      20.96         21.03                19.38
+             Real Effective Exchange Rate Index (REERI)
+                    Overall                                                      94.76           92.84        95.87        96.37       95.34        95.73                92.27
+                (% appreciation(+)/depreciation(-))                               0.53           -2.03         3.27         0.51        -1.07       -0.89                 -3.62
+                    Advanced                                                     91.02          90.53         91.86        92.04       89.46        89.90                87.60
+                (% appreciation(+)/depreciation(-))                               2.05           -0.54         1.47         0.19        -2.80        -2.63                -2.56
+                    Developing                                                  122.67          119.26       124.30        125.14      124.95       125.42               120.19
+                (% appreciation(+)/depreciation(-))                              -0.27           -2.78         4.22         0.68        -0.15        0.03                 -4.17
+
+                                                14
+        C. World Real GDP Growth (%)                                               6.7              3.8          3.3          3.4          3.4
+
+^
+    Wage Order No. NCR-27 provided for a two-tranche increase in the daily minimum wage, comprising a ₱60 adjustment effective 25 July 2026 and a further ₱25 increase effective 20 January 2027.
+    However, its implementation was suspended pending court proceedings. Subsequently, Wage Order No. NCR-28 implemented the first tranche, raising the daily minimum wage to ₱755 effective
+    26 September 2026.
+   PHILIPPINES
+   SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                          23-Dec-26
+page 4
+           Item                                                            2021       2022      2023        2024       2025         2025           2026
+
+IV. EXTERNAL SECTOR (cont'd)
+                                                                                                                                           Jan-Sep
+   D. Current Account Balance (US$ million) 15                            -5,943    -18,261    -12,387     -18,565     -16,851 p   -13,974 p     -21,101 p
+      (% of GNI)                                                            -1.5       -4.3       -2.6         -3.6       -3.0 p       -3.4 p       -5.2 p
+      (% of GDP)                                                            -1.5       -4.5       -2.8        -4.0        -3.5 p       -4.0 p      -6.0 p
+                                                                                                                                           Jan-Oct
+   E. Trade Balance (US$ million) 15, 16                                 -52,806    -69,701    -66,036     -68,863    -67,160 p    -41,766 p,a -54,376 p,a
+                                     15, 16
+   F. Exports (Goods; US$ million)                                        54,228    57,710      55,257     55,056      63,435 p    70,527 p,a    84,710 p,a
+      (% change)                                                             12.5      6.4         -4.3      -0.4        15.2 p       13.9  p,a
+                                                                                                                                                   20.1 p,a
+                                                                                                                                           Jan-Sep
+     (% of GDP)                                                              13.8      14.3        12.6        11.9       13.0 p      17.9 p,a     20.9 p,a
+                                                                                                                                           Jan-Oct
+   G. Imports (Goods; US$ million) 15, 16                                107,034    127,412    121,292     123,920    130,594 p    112,293 p,a 139,086 p,a
+      (% change)                                                            30.5       19.0        -4.8        2.2        5.4 p        4.8 p,a    23.9 p,a
+                                                                                                                                           Jan-Sep
+     (% of GDP)                                                             27.2        31.5      27.8        26.8       26.8 p      28.6 p,a      34.3 p,a
+   H. Cash Remittances (US$ million)                                                                                                     Jan-Oct
+      (coursed through banks)                                             31,418    32,539      33,491      34,493     35,634 p    29,202 p   29,893 p
+      (% change)                                                              5.1       3.6       2.9          3.0        3.3 p       3.2 p      2.4 p
+     Personal remittances 17                                             34,884      36,136     37,210      38,341     39,619 p     32,493 p    33,280 p
+     (% change)                                                              5.1        3.6       3.0         3.0         3.3 p         3.2 p       2.4 p
+                                                                                                                                           Jan-Sep
+   I. Investments, Net (US$ million) 15, 18                               -6,433    -13,885    -13,606     -19,064    -11,548 p     -11,013 p   -15,373 p
+       of which: Net Direct Investments                                   -9,732      -5,631    -5,400      -6,700    -6,520 p      -5,224 p     -5,794 p
+                 Net Portfolio Investments                                10,237     -1,684       3,544      -3,528     1,816 p          49 p    -1,350 p
+                 Financial Derivatives                                        49         -48        -115       -271        25 p          27 p        123 p
+                 Other Investments                                        -6,987     -6,523     -11,635     -8,566    -6,869 p      -5,865 p      -8,351 p
+     Memo items:
+             Net Foreign Direct Investments 19                            11,983     9,492       8,925       9,398      8,122 p      6,019 p       5,399 p
+
+
+               Net Foreign Portfolio Investments 20                       -2,428      1,402         -81     4,488       3,648 p      5,434 p       1,132 p
+                                                                                                                                          Jan-Nov
+   J. Overall BOP Position (US$ million) 21                                1,345     -7,263      3,672        609      -5,661       -4,834      -6,343
+   K. Net International Reserves, (MA-NIR)                                                                                                End-Nov
+      (end-of-period; US$ million)                                       108,792    96,130     103,725     106,234    110,814      111,225    100,087
+   L. Total Foreign Assets, BSP-GIR (end-of-period, US$ million)         108,794    96,149     103,753     106,256    110,833      111,254      100,517
+      (in months of imports of goods & payment
+         for services and income) 22                                         9.7       7.2         7.6        7.3        7.3          7.4            6.2
+      as a % of short-term debt based on Residual Maturity 23              552.2     394.4       401.2      407.0      408.7        402.2          327.0
+                                                                                                                                          End-Sep
+   M. External Debt (end-of-period; US$ million) 24                      106,428    111,268    125,394     137,628    147,651      149,093     157,815
+     (% of GNI)                                                             26.1       26.0       25.9        26.4       26.4 p       27.0 p      28.1 p
+     (% of GDP)                                                            27.0        27.5       28.7        29.8       30.3 p       30.9 p      32.3 p
+   N. External Debt Service Ratio (%)                                                                                                     Jan-Sep
+      (% of exports of goods and receipts from services and income) 15      7.5         6.3        10.3        11.5       8.3 p        8.7 p      8.2 p
+      (% of current account receipts)                                       7.0         5.9         9.8       10.9        7.9 p        8.3 p      7.9 p
+
+   O. External Debt Service Burden (% of GDP)                                2.3         2.1        3.4        3.7        2.7 p        2.9 p         2.9 p
+   P. Foreign Interest Payments (% of GDP)                                  0.5         1.0         1.6         1.8        1.7 p        1.7 p        1.6 p
+   Q. Principal Payments (% of GDP)                                          1.8         1.1        1.8         1.9        1.1 p        1.2 p        1.2 p
+   PHILIPPINES
+   SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                                                                                                                           23-Dec-26
+
+page 5
+            Item
+
+
+
+V. SURVEYS                                                         2023                              2024                               2025                                                      2026
+                                                      Q1        Q2        Q3      Q4       Q1      Q2       Q3      Q4       Q1      Q2      Q3       Q4     Jan     Feb     Mar       Apr      May       Jun    Jul     Aug     Sep    Oct     Nov
+                                    25
+   A. Business Confidence Index                       34.0     40.8    35.8      35.9     33.1    32.1     32.9    44.5     31.2    28.8    23.2     29.7     0.9     8.2    -24.3     -35.8    -25.2     0.0    -20.3   -10.9   -8.4   -22.6 -15.7
+
+
+                                                                   2023                              2024                               2025                              2026
+                                                      Q1        Q2        Q3      Q4       Q1      Q2       Q3      Q4       Q1      Q2      Q3       Q4      Q1      Q2      Q3        Q4
+                                       26
+   B. Consumer Confidence Index                      -10.4     -10.5    -9.6     -19.0   -10.9    -20.5    -15.6    -11.1   -13.0   -14.0   -9.8     -22.2   -15.8   -42.0   -29.8     -33.8
+
+
+                                                                                                    2025                                                                                                 2026
+                                                27
+   C. Philippines' Purchasing Managers' Index         Jan      Feb      Mar       Apr     May     Jun       Jul    Aug      Sep      Oct    Nov      Dec     Jan     Feb     Mar       Apr      May       Jun    Jul     Aug     Sep    Oct     Nov
+         Philippine Institute for Supply Management (PISM)
+            Overall                                   51.2     52.0     51.7     52.7     50.3    50.5     47.9    49.0     48.6    50.0    48.1     50.8    50.2    49.0    47.7      48.8     50.9      48.8   47.6    47.4    48.7   48.7
+            Manufacturing                             53.3     55.0     51.8     50.5     48.2    50.3     46.8    48.1     48.5    50.1    48.3     50.6    49.3    49.9    47.2      47.6     48.4      48.6   49.5    48.6    51.5   48.6
+            Services                                  51.3     50.9    52.4      55.6     51.0    50.1     48.3    50.6     49.1     51.2   48.0     50.8    51.3    49.7     49.1     51.0     53.8      49.7   47.5    48.3    48.5    50.1
+            Retail and Wholesale                      50.9     51.2    50.4      49.4     50.8    51.0     48.1    46.4     48.0    48.2    47.8     49.0    50.9    47.1    46.0      44.7     47.5      46.7   46.0    44.5    46.8   46.8
+         S&P Global (formerly IHS Markit)
+     Manufacturing                                    52.3     51.0    49.4      53.0     50.1    50.7     50.9    50.8     49.9    50.1    47.4     50.2    52.9    54.6     51.3     48.3     50.8      50.9   51.8    54.9    49.6    49.1   48.4
+
+
+VI. POVERTY AND SAVINGS
+
+
+   A. CPI for Bottom 30% Income Households            2018     2019    2020      2021    2022     2023    2024     2025             2019 2020        2021    2022    2023    2024      2025     2026
+                                       28
+     in the Philippines (2018=100)                                                                                                                            Jan - Nov
+
+
+     Philippines                                     100.0     101.9   104.5     108.9    116.1   123.9    129.1   129.4            101.8   104.3 108.8      115.6   123.6   129.0     129.2 138.3
+            (% change)                                           1.9      2.6      4.2     6.6      6.7      4.2     0.3              1.9      2.5     4.3     6.3     6.9       4.3     0.2     7.0
+           Food                                      100.0 100.4       102.3     106.1    112.9   122.3   129.4    127.6            100.3 102.0 106.0        112.4   121.8   129.4     127.4    136.1
+                  (% change)                                    0.4        1.9     3.7     6.4      8.3      5.9     -1.4             0.5      1.7     3.9     6.1     8.4       6.2     -1.6    6.9
+           Non-Food                                  100.0     102.7   105.2     110.0    117.4   122.8    125.5   127.7            102.6 105.0 109.8        117.1   122.7   125.4     127.6 137.0
+                  (% change)                                     2.6      2.5      4.6     6.8      4.5      2.2     1.8              2.6      2.4     4.6    6.6      4.8       2.2      1.7     7.4
+
+
+     NCR                                             100.0     102.3   104.5     107.6    113.2   121.3    125.5   128.4            102.1   104.3    107.5   112.7   121.1   125.3     128.2 133.9
+            (% change)                                           2.3      2.2      2.9     5.2      7.2      3.5     2.4              2.2      2.1     3.1    4.9      7.4       3.4     2.4     4.4
+           Food                                      100.0     101.6   105.2     108.9    115.3   124.2    129.5   131.9            101.3   104.7 108.8      114.6   123.9   129.1      131.7 135.9
+                  (% change)                                     1.6      3.6      3.5     5.9      7.7      4.3     1.8              1.4      3.3     3.9     5.3     8.1       4.2     2.0      3.2
+           Non-Food                                  100.0     102.5   103.4     105.9   110.9    118.5   122.0    125.3            102.4   103.3    105.7   110.6   118.4   121.9      125.1 132.0
+                  (% change)                                     2.4      0.9      2.4     4.8      6.8     3.0      2.7              2.5      0.9     2.3     4.7    7.0        3.0     2.6      5.5
+
+
+     AONCR                                           100.0     101.9   104.5     109.0    116.2   124.0    129.2   129.5            101.8   104.3 108.9      115.7   123.7   129.1     129.3    138.5
+            (% change)                                           1.9      2.6      4.3     6.6      6.7      4.2     0.2              1.9      2.5     4.4     6.3     6.9       4.4     0.1       7.1
+           Food                                      100.0 100.4       102.2     106.0    112.8   122.2   129.4    127.4            100.3   101.9    105.9   112.3   121.8   129.4     127.2     136.1
+                  (% change)                                     0.3       1.8     3.8     6.4      8.4      5.9    -1.6              0.5      1.6     3.9     6.1     8.4       6.3     -1.7     7.0
+           Non-Food                                  100.0     102.7   105.3     110.2    117.8   123.0    125.7   127.8            102.6   105.1    110.0   117.4   122.9   125.6     127.7    137.3
+                  (% change)                                     2.7      2.5      4.7     6.9      4.4      2.2      1.7             2.7      2.5     4.7    6.7      4.7       2.1      1.7     7.5
+
+
+   B. Annual Per Capita Poverty Incidence and         2021             2023              2025
+                               29
+     Threshold (population)
+     Poverty Incidence (PI), %                          18.1              15.5              9.7
+
+
+     Per Capita Poverty Threshold, ₱                 28,794            33,296            35,121
+            First semester estimates
+     Per Capita Food Threshold, ₱                    20,046            22,994            24,385
+        PHILIPPINES
+        SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                                                    23-Dec-26
+
+
+    page 6
+              Item                                                     2021      2022       2023       2024       2025       2025            2026
+
+
+VII.    INTEREST RATES (% p.a., average)
+                                                                                                                                                                            Latest
+        A. Nominal Interest Rates                                                                                                                                Available Data
+           1. T-Bills 30                                                                                                         Jan - Dec                     18 Aug '20
+                                 35-day                                    …         …          …          …          …             …               …                           1.16
+                                                                                                                                                               14 Dec '26
+                                                                                                                                                         ^
+                                 91-day                                  1.11     1.86       5.40       5.65        5.22        5.22           5.27                            6.44
+                                 182-day                                1.43      2.36       5.75       5.86        5.42        5.42           5.57 ^                          6.64
+                                 364-day                                1.69      2.47      6.00        5.96        5.53        5.53           5.70 ^                          6.86
+
+                                                                                                                                                                          ^^
+                                                                                                                                 Jan - Oct                    25 Nov'26
+           2. Time Deposits (all maturities) 31                        0.46 p     1.62 p     4.19 p     4.49 p      4.11 p      4.17     p
+                                                                                                                                               3.79      p
+                                                                                                                                                                               4.95    p
+
+
+
+
+           3. Lending Rates 31
+                  High                                                  9.96 p   10.70 p    12.20 p     13.10 p    12.36 p     12.44     p
+                                                                                                                                              10.85 p                           11.11 p
+                  Low                                                   5.58 p    5.69 p     7.46 p     7.83 p      7.32 p     7.40      p
+                                                                                                                                               6.54 p                           7.15 p
+
+                                                                                                                                 Jan - Sep
+           4. Bank Ave. Lending Rates (all maturities) 31              6.07 p     5.99 p     7.55 p     7.89 p     7.84 p       7.82 p          7.71 p
+
+           5. BSP Rates 32                                                                                                             Nov
+                           Overnight Lending Facility (OLF)^^^          2.50      2.66       6.70       6.77        6.01        5.25           6.00          21 - 22 Dec '26
+                           Overnight Reverse Repurchase (ON RRP) ^^^   2.00       3.07       6.16       6.33        5.23        4.74           5.50                            5.76
+                           Overnight Deposit Facility (ODF) ^^^         1.50      2.37       5.64       5.83        4.74        4.25           5.00
+                           Term Deposit Facility (TDF)                                                                              Dec^^^^                    23 Dec '26
+                              7-day WAIR                                1.72      3.22       6.53       6.41        5.38         4.61          5.62                            5.73
+                              14-day WAIR                               1.76      2.89       6.55       6.47        5.54            …               …                              …
+                              28-day WAIR                                  …         …          …          …          …             …               …                              …
+
+
+                           BSP Securities 33                                                                                           Nov                     18 Dec '26
+                              28-day WAIR                               1.77      3.34       6.66       6.58        5.43        5.03           5.72                            5.68
+                              56-day WAIR                                  …         …       6.75       6.54        5.63            …               …                              …
+
+
+        B. Real Interest Rates 34
+           1. T-Bills 30                                                                                                         Jan - Nov
+                                 35-day                                   ….         ….        ….          ….         ….            ….              ….
+                                 91-day                                -2.79     -3.94      -0.60       2.45        3.52        3.65          -0.58
+                                 182-day                               -2.47     -3.44      -0.25       2.66        3.72        3.85          -0.27
+                                 364-day                               -2.21      -3.33     0.00        2.76        3.83        3.96           -0.14
+
+                                                                                                                                 Jan - Oct
+           2. Time Deposits (all maturities) 31                        -3.44 p   -4.18 p     -1.81 p    1.29 p      2.41 p      2.47     p
+                                                                                                                                              -1.81      p
+
+
+
+           3. Lending Rate 31
+                  High                                                 6.06 p     4.90 p     6.20 p     9.90 p    10.66 p      10.74     p
+                                                                                                                                               5.25      p
+
+
+                  Low                                                   1.68 p    -0.11 p    1.46 p     4.63 p      5.62 p     5.70      p
+                                                                                                                                              0.94       p
+
+
+
+                                                                                                                                 Jan - Sep
+           4. Bank Ave. Lending Rates (all maturities) 31               2.17 p    0.19 p     1.55 p     4.69 p      6.14 p       6.12 p         2.31 p
+
+
+           5. BSP Rates 32                                                                                                             Nov
+                           Overnight Lending Facility (OLF)            -0.60     -5.44      0.70       3.57         4.31        3.75           -1.40
+                           Overnight Reverse Repurchase (ON RRP)       -1.10     -5.03       0.16       3.13        3.53        3.24           -1.90
+                           Overnight Deposit Facility (ODF)            -1.60     -5.73      -0.36      2.63        3.04         2.75          -2.40
+                           Term Deposit Facility (TDF)
+                              7-day WAIR                               -1.38     -4.88       0.53        3.21       3.68        3.25           -1.84
+                              14-day WAIR                              -1.34      -5.21      0.55       3.27        3.84            ….              ….
+                              28-day WAIR                                 ….         ….        ….          ….         ….            ….              ….
+
+
+                           BSP Securities 33
+                              28-day WAIR                               -1.33    -4.76       0.66       3.38        3.73        3.53           -1.68
+                              56-day WAIR                                 ….         ….      0.75       3.34        3.93            ….              ….
+
+^
+    December 2026 data covers the period 1-14 December 2026, including the final scheduled auction for the month.
+^^
+    Data refers to the latest available bank report for the week ending Wednesday.
+^^^
+    On 17 December 2026, the Monetary Board decided to raise the Target RRP Rate by 25 basis points to 5.75 percent effective 18 December 2026.
+    The ODF Rate and OLF Rate were adjusted to 5.25 percent and 6.25 percent, respectively.
+^^^^
+       December 2026 data covers the period 1-23 December 2026, including the final scheduled auction for the month.
+
+^^ Beginning 18 September 2020, the BSP has offered BSP Securities as part of its initiative to shift to more market-based monetary operations. The inclusion of BSP Securities
+        PHILIPPINES
+        SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                23-Dec-26
+
+ page 7
+                Item                                 2022      2023         2024      2025     2025         2026
+
+VIII.   MONETARY 35, 36
+
+
+        A. Reserve Money                                                                           End-Nov
+           (₱ billion)                                 3,781    3,989        4,011     3,734     3,594           3,867 p
+           (% change)                                   5.1       5.5         0.6      -6.9      -2.6             7.6
+
+
+        B. Narrow Money (M1)                                                                          End-Oct
+           (₱ billion)                                6,623     6,866        7,394     7,923    7,502            7,954 p
+           (% change)                                   6.8        3.7         7.7       7.2       8.4             6.0
+
+
+        C. Broad Money (M3)
+           (₱ billion)                               16,406     17,441      18,790    20,152    19,108      20,706 p
+           (% change)                                   6.9       6.3          7.7       7.2       8.3             8.4
+                                                                                                   End-Sep
+           (% to GDP)                                  74.5       71.7        71.0      71.9     68.4             70.5
+
+
+        D. Expanded Liquidity (M4) 37                                                                 End-Oct
+                                                                                                                          p
+           (₱ billion)                               18,937    20,340       21,897    23,586    22,521          24,562
+           (% change)                                   8.0        7.4         7.7       7.7      8.0              9.1
+                                                                                                   End-Sep
+           (% to GDP)                                  86.0       83.7        82.8      84.2     80.8             83.6
+
+
+        E. Domestic Claims                                                                            End-Oct
+                                                                                                                          p
+           (₱ billion)                               17,002     18,591      20,525    22,686    21,586      24,069
+          (% change)                                    12.7       9.3        10.4      10.5      10.6             11.5
+                                                                                                   End-Sep
+          (% to GDP)                                   77.2      76.5         77.6      81.0      77.6           82.0
+
+
+          1. Net Claims on Central Government                                                         End-Oct
+                                                                                                                          p
+                Nominal: ₱ billion                    4,524      5,169       5,538     6,137    5,662            6,272
+                            (% change)                 20.3       14.3          7.1     10.8      10.0            10.8
+                                  38                                                                                      p
+                Real: ₱ billion                       3,789      4,165       4,337     4,721    4,403            4,525
+                         (% change)                     11.3       9.9          4.1      8.9       8.2             2.8
+
+
+          2. Claims on Other Sectors
+                                                                                                                          p
+                Nominal: ₱ billion                   12,478     13,422      14,986    16,549    15,924          17,797
+                            (% change)                  10.2       7.6         11.7     10.4      10.8            11.8
+                                                                                                                          p
+                Real: ₱ billion 38                   10,451     10,816      11,736    12,730    12,383          12,841
+                         (% change)                     2.0        3.5         8.5       8.5      9.0              3.7
+
+
+        F. Foreign Currency Deposits (resident)
+          (₱ billion)                                  2,531    2,898        3,107     3,434     3,413           3,856 p
+          (% change)                                    15.2      14.5         7.2      10.5       6.3            13.0
+
+
+IX.     BANKING
+
+
+        A. Total Loans Outstanding - U/KBs
+           1. Gross of RRPs (₱ billion)              11,206     12,284      13,518    14,971    14,063          15,667 p
+                            (% change)                  13.3       9.6         10.1     10.7      10.2             11.4
+           2. Net of RRPs (₱ billion)                 10,931    11,705       13,138   14,400    13,793          15,421 p
+                            (% change)                  13.7          7.1      12.2      9.6      10.3            11.8
+      PHILIPPINES
+      SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                                       23-Dec-26
+
+ page 8
+            Item                                                                     2022         2023             2024            2025             2025            2026
+
+IX.   BANKING (cont'd)
+                                                                                                                                                        End-Oct
+      B. Non-Performing Loans - U/KBs (₱ billion) 39 *                                 337          380              425             442              453            500 p
+                                   % of total loans                                     2.9          3.0              3.0             2.8               3.1           3.0
+                                                                                                                                                        End-Jun
+      C. Capital Adequacy Ratio (Consolidated) - U/KBs *                               16.1         16.9             16.5            16.0 p           16.3            15.4 p
+
+
+                                                                                                                                                        End-Oct
+      D. Total Loans Portfolio, gross of IBCL, 40 *
+                                                                                                                                                                             p
+         net of amortization - PBS (₱ billion)                                      12,625       13,860           15,324           17,119          16,104          18,150
+                               (% change)                                             10.8           9.8             10.6            11.7            10.7            12.7
+
+                                                                                                                                                                             p
+      E. Deposit Liabilities - PBS (₱ billion) *                                    17,770       19,033           20,374          21,882           20,820         22,460
+                            (% change)                                                  9.4          7.1             7.0              7.4             7.0             7.9
+
+
+         Loans-to-Deposits Ratio - PBS 41 *                                            71.0        72.8              75.2           78.2             77.3           80.8     p
+
+
+
+
+      F. Total Resources of the Financial System                                    36,271      39,064 p          41,983 p        45,129 p          43,359 p       46,723 p
+                                     42
+         (₱ billion; includes BSP)
+
+
+X.    PUBLIC FINANCE
+
+
+      A. Total Outstanding Debt of the NG                                                                                                               End-Oct
+        (₱ billion) 43                                                               13,419      14,616            16,051         17,708            17,562         19,955
+                                                                                                                                                        End-Sep
+        (% to GDP)                                                                   60.9           60.1            60.7             63.2             63.1          66.9
+                                                                                                                                                        End-Oct
+        Domestic Debt (₱ billion)                                                    9,208       10,018           10,930           12,116           12,045         13,378
+                                                                                                                                                        End-Sep
+        (% to GDP)                                                                     41.8         41.2             41.3            43.3             43.3            45.1
+                                                                                                                                                        End-Oct
+        External Debt (₱ billion)                                                    4,210        4,598             5,121          5,592             5,517          6,577
+                                                                                                                                                        End-Sep
+        (% to GDP)                                                                     19.1         18.9             19.4           20.0              19.8           21.8
+
+
+      B. Total Public Sector Debt (₱ billion) 44                                     13,144       14,714           16,154
+        (% to GDP)                                                                    59.7         60.5              61.1
+
+
+         Domestic (₱ billion)                                                        8,539        9,753           10,742
+        (% to GDP)                                                                    38.8          40.1            40.6
+
+
+         Foreign (₱ billion)                                                         4,605        4,961             5,412
+        (% to GDP)                                                                    20.9         20.4             20.5
+
+
+                                                                                                                                                        Jan-Oct
+      C. NG Debt Service Payments (₱ billion)45                                      1,249         1,572           2,021           2,022             1,853          1,843 p
+
+
+        Interest                                                                       503          628              763             864              723             843 p
+                                                                                                                                                        Jan-Sep
+       (% to GDP)                                                                       2.3          2.6              2.9             3.1              3.3            3.6 p
+                                                                                                                                                        Jan-Oct
+        Principal                                                                      747          944             1,257           1,157            1,130          1,000 p
+
+* Based on the Selected Performance Indicators as of 4 December 2026 for U/KBs and PBS, posted by the Department of Supervisory Analytics (DSA).
+     PHILIPPINES
+     SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                            23-Dec-26
+
+ page 9
+               Item                                                  2022     2023     2024      2025     2025      2026
+
+
+X.   PUBLIC FINANCE (cont'd)
+
+                                                      45
+     D. National Government (NG) (₱ billion)                                                                Jan - Oct
+                                                                                                                               p
+          Revenues, of which:                                        3,546    3,824    4,419    4,453     3,808    4,064
+                                                                                                            Jan - Sep
+              (% to GDP)                                               16.1    15.7      16.7    15.9      16.7         16.5 p
+                                                                                                            Jan - Oct
+                                                                                                                               p
+              Tax                                                    3,220    3,429    3,801    4,077     3,467     3,673
+                                                                                                            Jan - Sep
+                                                                                                                               p
+              (% to GDP)                                              14.6      14.1     14.4    14.6       15.2        15.0
+                                                                                                            Jan - Oct
+              Non-Tax including Grants                                 326     395       618     376        341          391 p
+
+
+          Expenditures:                                              5,160    5,336    5,925    6,030     4,915     5,354 p
+                                                                                                            Jan - Sep
+                                                                                                                               p
+              (% to GDP)                                              23.4     21.9     22.4     21.5      22.3         22.5
+                                                                                                            Jan - Oct
+          Surplus (+)/Deficit (-)                                    -1,614   -1,512   -1,506   -1,577    -1,106   -1,289 p
+                                                                                                            Jan - Sep
+              (% to GDP)                                               -7.3    -6.2      -5.7    -5.6      -5.6          -6.1 p
+
+
+     E. Sources of Financing the NG Deficit 45                                                              Jan - Oct
+          Borrowings (net)                                            1,417   1,250    1,307     1,496    1,353     1,709 p
+                                                                                                                               p
+            Domestic (net) ( ₱ billion)                              1,027      812      905     1,177    1,106     1,180
+              (% to total NG surplus/deficit)                         63.6     53.7      60.1    74.6     100.0         91.5 p
+                                                                                                            Jan - Sep
+                                                                                                                               p
+              (% to GDP)                                               4.7      3.3       3.4      4.2      5.2          4.9
+                                                                                                            Jan - Oct
+            External (net) ( ₱ billion)                               390      438       402      320       247         529 p
+              (% to total NG surplus/deficit)                          24.1    29.0     26.7     20.3      22.3         41.0 p
+                                                                                                            Jan - Sep
+                                                                                                                               p
+              (% to GDP)                                                1.8      1.8      1.5       1.1      1.2         2.2
+                                                                                                            Jan - Oct
+            Change in Cash (₱ billion)                                -197    -262      -199      -80       247         420 p
+              (% to total NG surplus/deficit)                         -12.2    -17.4    -13.2     -5.1     22.3         32.6 p
+                                                                                                            Jan - Sep
+              (% to GDP)                                              -0.9      -1.1    -0.8      -0.3      0.8          1.0 p
+                                                                                                            Jan - Oct
+                                                  46
+          Financing Mix (external: domestic)                         24:76    25:75    25:75    20:80     18:82     25:75 p
+
+
+     F. Public Sector Borrowing Requirement (₱ billion) 47           -1,557   -1,419   -1,503   -1,556
+
+
+          (% to GDP)                                                   -7.1    -5.8      -5.7     -5.6
+
+                                                                47
+     G. Consolidated Public Sector Financial Position (CPSFP)
+          Total Surplus (+)/Deficit (-) (₱ billion)                  -805     -766      -871     -864
+
+
+          (% to GDP)                                                   -3.7    -3.2      -3.3     -3.1
+PHILIPPINES
+SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                  23-Dec-26
+
+page 10
+
+FOOTNOTES:
+
+  1    The PSA released the Revised and Rebased to 2018 National Accounts of the Philippines (NAP) on 20 April 2020. The salient
+       features of the revision and rebasing are as follows: adoption of the 2008 System of National Accounts (SNA)
+       recommendations and latest classification systems (i.e., 2009 Philippine Standard Industrial Classification, 2015 Philippine
+       Standard Commodity Classification, 2009 Philippine Classification of Individual Consumption According to Purpose, 2018
+       Philippine Standard Geographic Code); inclusion of new industries and expenditure commodities (i.e., information and
+       communication, accommodation and food service activities, education, human health and social work activities, valuables,
+       newly-highlighted export and import commodities); and updating of the base year to 2018.
+  2    Derived by dividing the peso Gross National Income (GNI) and Gross Domestic Product (GDP) at constant prices with the
+       peso/US$ rate corresponding to the base year (i.e., P52.6614 in 2018).
+  3    Data are derived by dividing nominal per capita GDP/GNI in pesos by the implied Purchasing-Power-Parity (PPP) conversion
+       rate of the International Monetary Fund World Economic Outlook (IMF WEO) as of October 2026. The GDP-PPP weights are
+       based on the 2021 survey by the World Bank Group’s International Comparison Program for new purchasing-power-parity
+       benchmarks. Data on per capita GDP starting 2000 in the IMF WEO may differ slightly from the SEFI figures inasmuch as the
+       latter is based on the revised historical Philippine Statistics Authority (PSA) numbers on national accounts as of November
+       2020.
+  4    Gross national saving in percent of GNI at current prices; per PSA's consolidated accounts as of June 2026.
+  5    Population estimates prior to 2009 are based on the PSA’s population projections using the 2000, 1990 and 1980 Census of
+       Population and Housing (CPH) data. Figures for 2009-2011 are the PSA’s estimates using the 2000 and 2010 CPH as start and
+       end dates of the reference population. Figures for 2007 to present are estimates by the DES staff based on the revised and
+       rebased to 2018 National Accounts data.
+  6    The Labor Force Survey (LFS) was originally conducted on a quarterly basis (i.e., January, April, July and October), with a sample
+       size of approximately 44,000 households. From April 2016 to October 2019, the LFS adopted the population projections based
+       on the 2010 Census of Population and Housing (CPH) and 2013 Master Sample (MS) Design. Beginning January 2020, the LFS
+       results, including the final 2019 LFS, have been estimated using the 2015 Population Census (POPCEN) and 2013 MS. Starting
+       February 2021, the monthly LFS has been conducted in between the regular quarterly LFS. The monthly LFS, with a sample size
+       of approximately 11,000 households only, generates national level of labor and employment statistics without regional
+       breakdown. However, the July 2021 LFS had regions as domain and covered 123,244 households.
+  7    Nominal wage rates refer to basic pay and cost of living allowance (COLA). The annual figures are as of December of the
+       reference year. Meanwhile, real wage rates are nominal wage rates deflated using the 2018-based Consumer Price Index (CPI).
+       Real wage rates prior to 2022 are estimated by BSP staff.
+  8    Starting with the January 2021 reference month, production and sales indices from the MISSI have been rebased to 2018, from
+       the 2000 base period. The major changes in the rebasing are: (1) the industry structure or classification; and (2) the weights
+       which measure the relevance of the industries. The industry classification for the 2018-based series follows the 2009 Philippine
+       Standard Industry Classification (PSIC), while the 2000-based series adopted the 1994 PSIC. For the rebased series, the weights
+       at the base year were computed based on the final results of the 2018 Census of Philippine Business and Industry (CPBI).
+       Further, rebased estimates are available beginning 2018.
+  9    Effective 4 February 2022, the base year of the Consumer Price Index (CPI) has been updated from 2012 to 2018. The rebasing of
+       the CPI is done periodically by PSA: (1) to ensure that the CPI market basket continues to capture goods and services
+       commonly purchased by households over time; (2) to update expenditure patterns of households; and (3) to synchronize its
+       base year with 2018 base year of the Gross Domestic Product and other indices produced by PSA.
+  10   On 27 June 2025, the BSP adopted the hedonic methodology for generating the Residential Property Price Index (RPPI). This
+       shift aligns the RPPI with international best practices, replacing the Residential Real Estate Price Index (RREPI). By factoring in
+       property-specific characteristics, such as location, size, and type, the hedonic method provides a more accurate measure of
+       residential property price movements. The RPPI has been backtracked from Q1 2019.
+  11   All figures are as of end-period.
+  12   Computed as the share-price divided by earnings per share.
+  13   Using the chained geometric method and a basket of currencies of major trading partners of the Philippines - United States,
+       euro area, Japan, Australia, China, Singapore, South Korea, Hong Kong, Malaysia, Taiwan, Indonesia, Saudi Arabia, United Arab
+       Emirates, and Thailand, and baskets for Advanced Countries (United States, euro area, Japan and Australia) and Developing
+       Countries (China, Singapore, South Korea, Hong Kong, Malaysia, Taiwan, Indonesia, Saudi Arabia, United Arab Emirates, and
+       Thailand). Reference period is at 1980 = 100.
+  14   Based on the April 2026 World Economic Outlook (WEO) of the International Monetary Fund (IMF)
+  15   Data are based on the Balance of Payments and International Investment Position Manual, 6th Edition (BPM6).
+  16   BPM6-based trade in goods data are sourced mainly from the PSA's International Merchandise Trade Statistics (IMTS) and are
+       adjusted to (1) exclude the value of goods that do not involve change in ownership such as goods for processing,
+       returned/replaced goods, and temporarily held goods; and (2) include other goods not covered in the IMTS such as fish bought
+       and caught in high seas, and goods procured in ports by carriers.
+  17   Personal remittances cover cash sent through banks and informal channels as well as remittances in kind. Personal
+       remittances are computed as the sum of net compensation of employees (i.e., gross earnings of overseas Filipino (OF) workers
+       with work contracts of less than one year, including all sea-based workers, less taxes, social contributions, and transportation
+       and travel expenditures in their host countries), personal transfers (i.e., all current transfers in cash or in kind by OF workers
+       with work contracts of one year or more as other household-to-household transfers between Filipinos who have migrated
+       abroad and their families in the Philippines) and capital transfers between households (i.e., the provision of resources for
+       capital formation purposes such as for construction of residential houses, between resident and non-resident households
+       without anything of economic value being supplied in return).
+PHILIPPINES
+SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                    23-Dec-26
+
+page 11
+
+FOOTNOTES (cont’d):
+
+  18      Balances in the financial account are derived by deducting net incurrence of liabilities from net acquisition of financial assets.
+          Negative balances indicate net borrowing while positive balances indicate net lending.
+  19      Net FDI flows refer to non-residents' net equity capital (i.e., placements less withdrawals) + reinvestment of earnings + net
+          balance of debt instruments (i.e. borrowings less repayments).
+  20      Net foreign portfolio investments (BOP concept) refer to non-residents' net placements in equity and debt securities issued by
+          residents.
+  21      The balance of payments (BOP) position corresponds to the change in BSP-NIR that is purely due to economic transactions,
+          excluding the effects of revaluation of reserve assets and gold monetization.
+  22      Number of months of average imports of goods, and payments of services and primary income that can be financed by
+          reserves.
+  23      Refers to adequacy of reserves to cover outstanding short-term external debt based on original maturity plus outstanding
+          principal amounts on medium- and long-term external loans of the public and private sectors falling due in the next 12
+          months. Figures reflect data based on debt service schedule on outstanding external debt and outstanding short-term external
+          debt as of 30 September 2026.
+  24      Covers debt owed to non-residents, with classification by borrower based on primary obligor per covering loan/rescheduling
+          agreement/document.
+  25      The Business Confidence Index (CI) represents the overall business outlook of firms belonging to the SEC's Top 7000
+          Corporations of the Philippines. Starting Q1 2020, sample firms belong to the Top 7,000 Corporations ranked based on total
+          assets from the Bureau van Dijk database. The index is computed as the percentage of firms with "improving" business
+          outlook less the percentage of firms with "deteriorating" business outlook. Starting 2026, the conduct of the BES shifted from
+          quarterly to monthly frequency.
+  26      The Consumer Confidence Index (CI) represents the overall outlook of consumers across three indicators: economic
+          conditions, family financial situation and family income. The index is computed as the average percentage of households with
+          "improving" outlook less the percentage of households with "deteriorating" outlook.
+  27      The Philippines' PMI produced by the PISM is based on monthly interviews of purchasing supply managers from top 500 - 600
+          manufacturing, services and wholesale and retail trade firms about the current market conditions. The overall index represents
+          the weighted average of PMI across these sectors. Meanwhile, the PMI produced by S&P Global is based on monthly replies to
+          questionnaires sent to purchasing executives in over 450 industrial companies. For all indices, an index above 50 indicates an
+          expansion, and an index below 50 implies a contraction. Data are seasonally adjusted.
+  28      CPI for the bottom 30% income households measures the composite change over time of the retail prices of goods and
+          services commonly purchased by households in this income category and provides a more appropriate deflator of income and
+          inflator of food prices and other basic commodities for the lower-income group.
+  29      Poverty incidence refers to the proportion of families/individuals with per capita income/expenditure less than the per capita
+          poverty threshold to the total number of families/individuals, i.e., P=(Q/n)*100, where Q=number of families/individuals with per
+          capita annual income/expenditure less than the per capita poverty threshold, and n=total number of families/individuals.
+          Estimates on poverty incidence were based on income data from the Family Income and Expenditures Survey (FIES).
+          Meanwhile, poverty threshold refers to the minimum income/expenditure required for a family/individual to meet the basic
+          food and non-food requirements.
+  30      Monthly treasury bill (T-bill) rates were computed based on the auction date by BSP staff, which differs from the monthly T-bill
+          rates based on the issue date as computed by the Bureau of the Treasury (BTr).
+  31      Starting 1 January 2020, universal and commercial banks (U/KBs) are required to submit the amended reporting templates on
+          banks' lending and deposit rates or Interest Rates on Loans and Deposits (IRLD) in accordance with Circular Nos. 1029 and 1037,
+          series of 2019. Bank submissions with interest rates of 100% and above were excluded per account code from the computation
+          per the Department of Supervisory Analytics (DSA) and Supervisory Policy and Research Department's (SPRD) definition of
+          outliers. As such, IRLD data may not be consistent with the lending and deposit rates of U/KBs prior to 2020.
+  32      On 3 June 2016, the BSP adopted the interest rate corridor (IRC) to guide short-term market rates towards the BSP policy
+          interest rate, which is the overnight reverse repurchase (RRP) rate. The interest rates for the standing liquidity facilities—the
+          Overnight Lending Facility (OLF) and the Overnight Deposit Facility (ODF), form the corridor's upper and lower bound,
+          respectively. In addition, the Term Deposit Facility (TDF) serves as the main tool for absorbing liquidity. On 8 September 2023,
+          the BSP shifted to a variable-rate format with a pre-determined offer volume in the auction for the overnight RRP facility. In
+          this regard, the BSP signals its monetary policy stance through the Target RRP rate. Also, the BSP introduced a formal
+          operational target—the Overnight (ON) RRP rate. An operational target is a market-determined, short-term interest rate that
+          central banks can guide on a day-to-day basis using their monetary instruments to reflect the prevailing monetary policy
+          stance.
+  33      Beginning 18 September 2020, the BSP has offered BSP Securities as part of its initiative to shift to more market-based
+          monetary operations. The inclusion of BSP Securities issuance in the standard monetary operations of the BSP provides an
+          additional instrument for managing liquidity in the financial system and support the implementation of monetary policy
+          under the Interest Rate Corridor (IRC) framework. For its initial offering, the BSP auctioned the 28-day BSP Bill with an
+          indicative offer volume of Php 20 billion. On 30 June 2023, the BSP introduced the 56-day BSP Bill, with an initial offer volume
+          of Php 20 billion, to expand the range of BSP’s term instruments and increase the BSP’s flexibility to respond to changing
+          liquidity conditions while providing additional guidance to short-term market interest rate. The volume of offerings for the 28-
+          and 56-day BSP Bills are announced two days before the auction.
+  34      Real interest rates are computed as the nominal interest rate less the inflation rate (2018=100).
+  35      Data are based on the Standardized Report Forms (SRFs), a unified framework for reporting monetary and financial statistics to
+          the IMF.
+PHILIPPINES
+SELECTED ECONOMIC AND FINANCIAL INDICATORS                                                                                      23-Dec-26
+
+page 12
+
+FOOTNOTES (cont’d):
+  36      For items B-F, data are based on the Depository Corporations Survey (DCS) concept. The DCS is a consolidation of the balance
+          sheets of the central bank and other depository corporations (ODCs) [consisting of universal and commercial banks (U/KBs), thrift
+          banks (TBs), rural and cooperative banks (R/CBs), non-stock savings and loan associations (NSSLAs) and non-banks with quasi-
+          banking functions (NBQBs)]. In the process, interbank loans, deposit transactions and other intra-system accounts between BSP
+          and ODCs are eliminated, whenever possible.
+  37      Expanded liquidity (M4) is calculated by adding foreign currency deposits (FCDs) of residents to broad money (M3).
+  38      Data on real net claims were derived by multiplying the nominal value by the purchasing power of the peso using CPI (2018=100).
+  39      Gross NPL represents the actual level of NPL without any adjustment for loans treated as "loss" and fully provisioned.
+  40      Data on loan portfolio are gross of allowances to probable losses, unamortized discount/premium and net of amortization.
+          Starting March 2023, digital banks were included in the computation of the Philippine Banking System.
+  41      Data on loans include interbank loans, reverse repurchase and loans and receivables – others, gross of allowance for credit losses.
+          Meanwhile, deposits include peso and foreign currency deposits. Starting March 2023, digital banks were included in the
+          computation of the Philippine Banking System.
+  42      Data are based on the Financial Reporting Package, wherein asset is reported as gross of allowance for probable losses and
+          depreciation. Assets of Non-Bank Financial Institutions (NBFIs) are reported as gross of allowance for probable losses and net of
+          depreciation while that of the BSP are net of allowance for probable losses and depreciation.
+  43      Data are based on NG Debt data compiled by the Bureau of the Treasury and posted on its website as of 03 December 2026, 4:00
+          PM. External debt refers to National Government (NG) obligations (i.e., loans and debt securities) that are issued or contracted
+          abroad, typically under foreign jurisdictions or laws. The classification of debt is based on the place of issuance and applicable
+          legal framework, rather than the creditor's residency or the instrument's currency denomination.
+  44      Compiled by the Department of Finance; Based on the Government Finance Statistics Manual (GFSM) 2014, public sector debt
+          consists of the debt of all resident institutional units controlled directly, or indirectly, by resident government units—that is, all
+          units of the general government sector and resident public corporations less intra-sectoral debt holdings. Per DES staff
+          calculations, ratios to GDP were calculated using annualized GDP (i.e., sum of the data for the immediately preceding four [4]
+          quarters). Data are based on the Outstanding Public Sector Debt downloaded from the DOF website on 29 January 2026, 4:00 PM.
+  45      Data are based on the NG Cash Operations data posted on the BTr website as of 25 November 2026, 4:00 PM. Indicators under
+          "Sources of Financing the NG Deficit" follow the GFSM 2014 concept wherein reporting of debt amortization reflects the actual
+          principal repayments to creditor including those serviced by the Bond Sinking Fund (BSF); while financing includes gross
+          proceeds of liability management transactions such as bond exchange. Ratio to total NG surplus/deficit is computed using the
+          absolute value of the NG deficit. A positive ratio for net domestic and/or external borrowings means that the NG's domestic and/or
+          external borrowing contributed to financing the deficit, or in the case of a surplus, formed part of excess funds for financing
+          programmed expenditures. In contrast, a negative ratio means that the NG’s debt payments exceeded its borrowings. Source:
+          National Government Cash Operations, BTr.
+  46      Based on BTr definition, domestic and external financing are measured at gross levels.
+  47      Data from 2022 to 2023 are based on the Consolidated Public Sector Financial Position (CPSFP) posted by the Department of
+          Finance (DOF) on 19 January 2026, 4:00 PM, while data for 2024 to 2025 are based on the Budget of Expenditures and Sources of
+          Financing (BESF) FY 2027 posted by the Department of Budget and Management (DBM) on 11 August 2026. The data on percent to
+          GDP is based on the Department of Economic Statistics (DES) staff calculation using the latest nominal GDP released by the PSA.
+
+
+
+          LEGEND
+
+  a
+          Based on the International Merchandise Trade Statistics of the PSA
+  p
+          Preliminary
+   r
+          Revised
+  -       Not available
+   .      Rounds off to zero
+  ..      No transaction/ no quote/ no issue
+  …       Blank
+  ….      Not computed
+
+ Sources of Basic Data:
+      Philippine Statistics Authority, National Wages and Productivity Commission, Department of Labor and Employment, Department
+      of Finance, Bureau of Treasury, Bangko Sentral ng Pilipinas, and Philippine Stock Exchange
+

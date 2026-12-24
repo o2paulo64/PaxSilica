@@ -21,8 +21,8 @@ Built for an **AI-enthusiastic Filipino reader** who wants the unvarnished truth
 
 | Layer / Asset | Verified Scale | Key Links |
 | :--- | :--- | :--- |
-| **Canonical Knowledge Graph** | **`542` rows → `482` nodes, `60` typed edges** across 11 validated CSV tables (`208` verified sources, `56` reconciled claims, `36` normalized countries, `19` stakeholders, `16` open questions) | [`graph/`](graph/) · [`graph/graph.json`](graph/graph.json) |
-| **Primary Public Archive** | **`13` official government PDFs** (SHA-256 + text/OCR) + **`3` verbatim Malacañang / FSI captures** | [`documents/pdfs/`](documents/pdfs/) · [`runs/intake/owner-captures/`](runs/intake/owner-captures/) |
+| **Canonical Knowledge Graph** | **`558` rows → `493` nodes, `65` typed edges** across 11 validated CSV tables (`213` verified sources, `59` reconciled claims, `36` normalized countries, `19` stakeholders, `16` open questions) | [`graph/`](graph/) · [`graph/graph.json`](graph/graph.json) |
+| **Primary Public Archive** | **`15` official government PDFs** (SHA-256 + text/OCR, incl. `NCIP AO 3 s.2026` & `BSP SEFI 2026-12-23`) + **`6` verified text captures** (Palace/FSI/PSA/IEA/BHRRC) | [`documents/pdfs/`](documents/pdfs/) · [`runs/intake/owner-captures/`](runs/intake/owner-captures/) |
 | **Adversarial Audit Trail** | **Waves 1–5 blind dossiers + reciprocal audits** reconciling **`28` formal disputes** (`DSP-001`–`028`) & transparent corrections log | [`clash/disputes.csv`](clash/disputes.csv) · [`updates/CORRECTIONS.md`](updates/CORRECTIONS.md) |
 | **Reproducible Models & Tests** | **4 offline stdlib Python calculators** (power, water, fiscal/jobs, households) + graph pipeline — **`21/21` unit tests passing** | [`models/`](models/) · [`tests/`](tests/) |
 | **Full Public Dossier** | **Chapters 1–9** + Term Sheet + Final Assessment + Quick Start + What We Know / Don't Know + 2027 Watchlist + Living Maintenance Plan | [`docs/CHECKLIST.md`](docs/CHECKLIST.md) · [`docs/chapters/`](docs/chapters/) |
