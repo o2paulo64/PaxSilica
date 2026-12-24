@@ -149,7 +149,11 @@ def main() -> int:
         return 1
 
     out_path = args.root / "graph" / "graph.json"
-    out_path.write_text(json.dumps(bundle, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    rendered = json.dumps(bundle, indent=2, ensure_ascii=False) + "\n"
+    out_path.write_text(rendered, encoding="utf-8")
+    site_dir = args.root / "site"
+    if site_dir.is_dir():
+        (site_dir / "graph.json").write_text(rendered, encoding="utf-8")
     print(
         f"Wrote {out_path} ({bundle['summary']['total_nodes']} nodes, "
         f"{bundle['summary']['total_edges']} edges)."

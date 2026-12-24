@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pax Silica — Philippines Civic Evidence Explorer</title>
+  <meta name="description" content="Zero-backend interactive knowledge graph, claim verification ledger, ASEAN & global comparison matrix, and audited Philippines impact calculator for Pax Silica.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a href="#graph" class="brand-link" data-view-link="graph">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name">Pax Silica</span>
+            <span class="brand-sub">PH Evidence Explorer</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="primary-nav" aria-label="Explorer views">
+        <a href="#graph" class="nav-tab is-active" data-view="graph">
+          <span>Knowledge Graph</span>
+          <span class="nav-count" id="nav-count-graph">—</span>
+        </a>
+        <a href="#claims" class="nav-tab" data-view="claims">
+          <span>Claims Ledger</span>
+          <span class="nav-count" id="nav-count-claims">—</span>
+        </a>
+        <a href="#countries" class="nav-tab" data-view="countries">
+          <span>ASEAN &amp; Global</span>
+          <span class="nav-count" id="nav-count-countries">—</span>
+        </a>
+        <a href="#calculator" class="nav-tab" data-view="calculator">
+          <span>Impact Calculator</span>
+        </a>
+      </nav>
+
+      <div class="topbar-meta" aria-label="Dataset status">
+        <span class="meta-pill">Cutoff <strong id="meta-cutoff">2026-12-24</strong></span>
+        <span class="meta-tz">UTC+8</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="app-shell">
+    <div id="load-banner" class="load-banner" role="status" aria-live="polite" hidden></div>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 1: OVERVIEW & INTERACTIVE KNOWLEDGE GRAPH                   -->
+    <!-- ================================================================ -->
+    <section id="view-graph" class="view-section is-active" data-view-panel="graph" aria-labelledby="masthead-question">
+      <div class="masthead">
+        <div class="masthead-inner">
+          <div class="masthead-lead">
+            <p class="eyebrow">Central Civic Question · Cross-Examined Knowledge Graph</p>
+            <h1 id="masthead-question" class="masthead-title">
+              If Filipinos contribute land, power, water, labor, public money, or strategic alignment to Pax Silica, what do they receive in return, who receives it, and could they get a better deal?
+            </h1>
+          </div>
+          <div class="masthead-meta">
+            <dl class="kpi-strip" id="kpi-strip" aria-label="Knowledge graph live statistics">
+              <div class="kpi-cell">
+                <dt>Graph Nodes</dt>
+                <dd id="kpi-nodes">—</dd>
+              </div>
+              <div class="kpi-cell">
+                <dt>Verified Edges</dt>
+                <dd id="kpi-edges">—</dd>
+              </div>
+              <div class="kpi-cell">
+                <dt>Audited Claims</dt>
+                <dd id="kpi-claims">—</dd>
+              </div>
+              <div class="kpi-cell">
+                <dt>Jurisdictions</dt>
+                <dd id="kpi-countries">—</dd>
+              </div>
+              <div class="kpi-cell">
+                <dt>Primary Sources</dt>
+                <dd id="kpi-sources">—</dd>
+              </div>
+              <div class="kpi-cell">
+                <dt>Open Questions</dt>
+                <dd id="kpi-questions">—</dd>
+              </div>
+            </dl>
+            <p class="masthead-footnote" id="dataset-provenance">Loading canonical dataset…</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="graph-controls" aria-label="Knowledge graph filters">
+        <div class="controls-row">
+          <div class="search-field">
+            <label for="graph-search" class="sr-only">Search nodes</label>
+            <input id="graph-search" type="search" placeholder="Search entities, documents, sites, claims, IDs…" autocomplete="off">
+          </div>
+
+          <div class="control-group">
+            <label for="graph-certainty" class="control-label">Edge certainty</label>
+            <select id="graph-certainty">
+              <option value="all">All certainties</option>
+              <option value="verified">Verified</option>
+              <option value="documented_proposal">Documented proposal</option>
+              <option value="indirect">Indirect</option>
+              <option value="disputed">Disputed</option>
+            </select>
+          </div>
+
+          <label class="toggle-control">
+            <input type="checkbox" id="graph-connected-only" checked>
+            <span>Connected only</span>
+          </label>
+
+          <label class="toggle-control">
+            <input type="checkbox" id="graph-include-sources">
+            <span>Include raw sources</span>
+          </label>
+
+          <div class="graph-actions" role="group" aria-label="Canvas zoom controls">
+            <button type="button" class="btn-subtle" id="btn-zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+            <button type="button" class="btn-subtle" id="btn-zoom-out" title="Zoom out" aria-label="Zoom out">&minus;</button>
+            <button type="button" class="btn-subtle" id="btn-zoom-fit">Fit</button>
+            <button type="button" class="btn-subtle" id="btn-graph-reset">Reset</button>
+          </div>
+        </div>
+
+        <div class="type-filter-bar" id="graph-type-filters" role="group" aria-label="Filter by node type"></div>
+      </div>
+
+      <div class="graph-workspace">
+        <div class="graph-stage" id="graph-stage">
+          <svg id="graph-svg" class="graph-svg" role="img" aria-label="Interactive Pax Silica knowledge graph">
+            <defs>
+              <marker id="arrow-verified" viewBox="0 0 10 10" refX="19" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#4f565e"></path>
+              </marker>
+              <marker id="arrow-documented_proposal" viewBox="0 0 10 10" refX="19" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#7c5c2b"></path>
+              </marker>
+              <marker id="arrow-indirect" viewBox="0 0 10 10" refX="19" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#7d848b"></path>
+              </marker>
+              <marker id="arrow-disputed" viewBox="0 0 10 10" refX="19" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#b33a24"></path>
+              </marker>
+            </defs>
+            <g id="graph-viewport">
+              <g id="graph-edges-layer"></g>
+              <g id="graph-nodes-layer"></g>
+            </g>
+          </svg>
+
+          <div class="graph-status-overlay">
+            <span id="graph-visible-summary">—</span>
+            <span class="overlay-hint">Drag canvas to pan · Scroll to zoom · Drag or click nodes to inspect</span>
+          </div>
+
+          <div class="graph-legend" aria-label="Edge certainty legend">
+            <span class="legend-item"><span class="legend-line line-verified"></span>Verified</span>
+            <span class="legend-item"><span class="legend-line line-documented_proposal"></span>Documented proposal</span>
+            <span class="legend-item"><span class="legend-line line-indirect"></span>Indirect</span>
+            <span class="legend-item"><span class="legend-line line-disputed"></span>Disputed</span>
+          </div>
+        </div>
+
+        <aside class="inspector-drawer" id="inspector-drawer" aria-label="Node inspector">
+          <div class="inspector-header">
+            <div>
+              <p class="eyebrow">Node Inspector</p>
+              <h2 id="inspector-title">Select a node</h2>
+            </div>
+            <button type="button" class="btn-icon" id="btn-inspector-clear" title="Clear selection" aria-label="Clear selection" hidden>&times;</button>
+          </div>
+          <div class="inspector-body" id="inspector-body">
+            <p class="inspector-empty">
+              Click any node on the canvas or search above to inspect its verified attributes, provenance (<code>verified_by</code>, <code>run_ref</code>), linked primary sources, and incoming or outgoing relationships.
+            </p>
+            <div class="inspector-quickpicks" id="inspector-quickpicks"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 2: CLAIM VERDICT EXPLORER                                   -->
+    <!-- ================================================================ -->
+    <section id="view-claims" class="view-section" data-view-panel="claims" hidden aria-labelledby="claims-heading">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Verification Ledger · Echo-Chain Deduplicated</p>
+          <h1 id="claims-heading" class="section-title">Claim Verdict Explorer</h1>
+          <p class="section-lead">Every major public, diplomatic, and social claim audited against primary filings, transcripts, and cross-family verification.</p>
+        </div>
+        <div class="section-summary" id="claims-summary">—</div>
+      </div>
+
+      <div class="verdict-strip" id="claims-verdict-strip" role="group" aria-label="Filter by verdict"></div>
+
+      <div class="filter-bar">
+        <div class="search-field">
+          <label for="claims-search" class="sr-only">Search claims</label>
+          <input id="claims-search" type="search" placeholder="Search claim text, locators, counterevidence, claim ID…" autocomplete="off">
+        </div>
+        <div class="control-group">
+          <label for="claims-topic" class="control-label">Topic</label>
+          <select id="claims-topic">
+            <option value="all">All topics</option>
+          </select>
+        </div>
+        <div class="control-group">
+          <label for="claims-confidence" class="control-label">Confidence</label>
+          <select id="claims-confidence">
+            <option value="all">All confidence</option>
+          </select>
+        </div>
+        <button type="button" class="btn-subtle" id="btn-claims-expand-all">Expand all</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table claims-table">
+          <thead>
+            <tr>
+              <th scope="col" class="col-id">ID</th>
+              <th scope="col" class="col-verdict">Verdict</th>
+              <th scope="col">Claim &amp; Primary Evidence</th>
+              <th scope="col" class="col-topic">Topic</th>
+              <th scope="col" class="col-conf">Confidence</th>
+              <th scope="col" class="col-roots">Roots</th>
+            </tr>
+          </thead>
+          <tbody id="claims-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 3: PHILIPPINES VS. ASEAN & GLOBAL MATRIX                    -->
+    <!-- ================================================================ -->
+    <section id="view-countries" class="view-section" data-view-panel="countries" hidden aria-labelledby="countries-heading">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Comparative Bargaining Matrix · Unknown &ne; Zero</p>
+          <h1 id="countries-heading" class="section-title">Philippines vs. ASEAN &amp; Global Partners</h1>
+          <p class="section-lead">Normalized comparison of Pax Silica roles, land and capital commitments, safeguards, risks, and domestic scrutiny. Blank fields represent unverified or undisclosed terms, never zero.</p>
+        </div>
+        <div class="section-summary" id="countries-summary">—</div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="segment-tabs" id="countries-tabs" role="tablist" aria-label="Jurisdiction cohorts">
+          <button type="button" class="segment-tab is-active" role="tab" aria-selected="true" data-cohort="asean">ASEAN (11 States)</button>
+          <button type="button" class="segment-tab" role="tab" aria-selected="false" data-cohort="signatories">Pax Silica Signatories + Taiwan</button>
+          <button type="button" class="segment-tab" role="tab" aria-selected="false" data-cohort="all">All Jurisdictions</button>
+        </div>
+
+        <div class="search-field">
+          <label for="countries-search" class="sr-only">Search countries</label>
+          <input id="countries-search" type="search" placeholder="Search country, role, agreement, risks, safeguards…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="table-wrap matrix-wrap">
+        <table class="data-table countries-table">
+          <thead>
+            <tr>
+              <th scope="col" class="sticky-col">Jurisdiction</th>
+              <th scope="col">Role &amp; Date</th>
+              <th scope="col">Counterparty</th>
+              <th scope="col">Agreement Type</th>
+              <th scope="col" class="num-col">Land (ha)</th>
+              <th scope="col" class="num-col">Committed Capex ($M)</th>
+              <th scope="col">Contributions</th>
+              <th scope="col">Benefits</th>
+              <th scope="col">Safeguards</th>
+              <th scope="col">Risks</th>
+              <th scope="col">Protest / Scrutiny</th>
+            </tr>
+          </thead>
+          <tbody id="countries-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- VIEW 4: INTERACTIVE PHILIPPINES IMPACT CALCULATOR                -->
+    <!-- ================================================================ -->
+    <section id="view-calculator" class="view-section" data-view-panel="calculator" hidden aria-labelledby="calc-heading">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Audited Quantitative Counterfactuals</p>
+          <h1 id="calc-heading" class="section-title">Philippines Impact Calculator</h1>
+          <p class="section-lead">Adjust hypothetical load, cooling architecture, impoundment, fiscal horizon, and tariff shock assumptions to test physical and fiscal bounds.</p>
+        </div>
+        <div class="method-badge" role="note">
+          <strong>Methodology:</strong> Hypothetical sensitivity screen only &mdash; <code>Unknown &ne; 0</code>; mirrors audited offline Python models (<code>21/21</code> unit tests, zero PUE double-counting).
+        </div>
+      </div>
+
+      <!-- BAND 1: POWER & LUZON GRID STRESS -->
+      <article class="calc-band" aria-labelledby="calc-power-title">
+        <div class="calc-band-header">
+          <div>
+            <span class="band-index">01</span>
+            <h2 id="calc-power-title">Power Demand, Luzon Peak &amp; 500 MW Solar Gap</h2>
+          </div>
+          <p class="band-source">Formula parity: <code>models/power_model.py</code> · Binding site service MW: <span class="unknown-inline">Unknown / Unspecified (QST-006)</span></p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <div class="preset-row" aria-label="IT MW presets">
+              <span class="preset-label">IT Load presets</span>
+              <button type="button" class="preset-btn" data-power-mw="50">50 MW</button>
+              <button type="button" class="preset-btn is-active" data-power-mw="100">100 MW</button>
+              <button type="button" class="preset-btn" data-power-mw="500">500 MW</button>
+              <button type="button" class="preset-btn" data-power-mw="1000">1 GW</button>
+              <button type="button" class="preset-btn" data-power-mw="3000">3 GW</button>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-it-mw">Rated IT Capacity (MW)</label>
+                <output id="out-it-mw" for="calc-it-mw">100 MW</output>
+              </div>
+              <input id="calc-it-mw" type="range" min="50" max="3000" step="50" value="100">
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-util">IT Utilization (%)</label>
+                <output id="out-util" for="calc-util">75%</output>
+              </div>
+              <input id="calc-util" type="range" min="60" max="100" step="1" value="75">
+              <div class="range-ticks"><span>60%</span><span>75%</span><span>85%</span><span>100%</span></div>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-pue">Power Usage Effectiveness (PUE)</label>
+                <output id="out-pue" for="calc-pue">1.40</output>
+              </div>
+              <input id="calc-pue" type="range" min="1.25" max="1.60" step="0.01" value="1.40">
+              <div class="range-ticks"><span>1.25</span><span>1.40</span><span>1.60</span></div>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-coinc">Grid Peak Coincidence (%)</label>
+                <output id="out-coinc" for="calc-coinc">100%</output>
+              </div>
+              <input id="calc-coinc" type="range" min="85" max="100" step="1" value="100">
+              <div class="range-ticks"><span>85%</span><span>92%</span><span>100%</span></div>
+            </div>
+
+            <div class="slider-row divider-top">
+              <div class="slider-head">
+                <label for="calc-solar-cf">500 MW ACWA Solar Capacity Factor (%)</label>
+                <output id="out-solar-cf" for="calc-solar-cf">20%</output>
+              </div>
+              <input id="calc-solar-cf" type="range" min="18" max="22" step="1" value="20">
+              <div class="range-ticks"><span>18% (90 MW)</span><span>20% (100 MW)</span><span>22% (110 MW)</span></div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="metric-ledger" id="power-metrics"></div>
+
+            <div class="visual-compare" id="power-bars"></div>
+
+            <div class="sub-panel">
+              <h3>500 MW ACWA Solar vs. 3,000 MW Hub Ambition</h3>
+              <p class="band-source">Note: Top sliders vary <strong>rated IT MW</strong> (multiplied by PUE); BCDA's 3,000 MW hub estimate below is already <strong>facility-wide</strong> (no extra PUE applied).</p>
+              <div class="metric-ledger compact" id="solar-metrics"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- BAND 2: COOLING WATER & DRY-SEASON IMPOUNDMENT -->
+      <article class="calc-band" aria-labelledby="calc-water-title">
+        <div class="calc-band-header">
+          <div>
+            <span class="band-index">02</span>
+            <h2 id="calc-water-title">Cooling Water (PUE-Invariant) &amp; Jan–Apr Dry-Season Impoundment</h2>
+          </div>
+          <p class="band-source">Formula parity: <code>models/water_model.py</code> · Permitted site draw &amp; firm dry yield: <span class="unknown-inline">Unknown / Unspecified (QST-006)</span></p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <div class="preset-row" aria-label="Cooling architecture presets">
+              <span class="preset-label">Cooling WUE (L/kWh IT)</span>
+              <button type="button" class="preset-btn" data-wue="0">Air Min (0.00)</button>
+              <button type="button" class="preset-btn" data-wue="0.20">Air High (0.20)</button>
+              <button type="button" class="preset-btn" data-wue="0.25">MS APAC (0.25)</button>
+              <button type="button" class="preset-btn is-active" data-wue="1.57">AWS SG (1.57)</button>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-wue">On-Site WUE (L / IT kWh)</label>
+                <output id="out-wue" for="calc-wue">1.57 L/kWh</output>
+              </div>
+              <input id="calc-wue" type="range" min="0" max="2.00" step="0.01" value="1.57">
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-reclaimed">Reclaimed Water Makeup (%)</label>
+                <output id="out-reclaimed" for="calc-reclaimed">0%</output>
+              </div>
+              <input id="calc-reclaimed" type="range" min="0" max="100" step="5" value="0">
+            </div>
+
+            <div class="inline-note">
+              On-site cooling uses Band 1 IT MW &amp; utilization (<code>IT &times; util &times; 8,760 &times; WUE / 365,000</code>) — strictly <strong>invariant to PUE</strong>.
+              <button type="button" class="link-btn" id="btn-water-bench">Load 100 MW @ 100% benchmark</button>
+            </div>
+
+            <div class="divider-top">
+              <p class="sub-eyebrow">Dry-Season Impoundment (Jan–Apr Drawdown)</p>
+              <div class="preset-row">
+                <button type="button" class="preset-btn is-active" data-imp-mld="65">65 MLD</button>
+                <button type="button" class="preset-btn" data-imp-mld="90">90 MLD</button>
+                <button type="button" class="preset-btn" data-imp-mld="120">120 MLD</button>
+                <button type="button" class="preset-btn" data-imp-mld="130">130 MLD</button>
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="calc-imp-mld">Hub Industrial Demand (MLD)</label>
+                  <output id="out-imp-mld" for="calc-imp-mld">65 MLD</output>
+                </div>
+                <input id="calc-imp-mld" type="range" min="65" max="130" step="1" value="65">
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="calc-imp-days">Dry-Season Drawdown Horizon (days)</label>
+                  <output id="out-imp-days" for="calc-imp-days">120 days</output>
+                </div>
+                <input id="calc-imp-days" type="range" min="90" max="120" step="30" value="120">
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="calc-imp-loss">Evaporation &amp; Seepage Losses (MLD)</label>
+                  <output id="out-imp-loss" for="calc-imp-loss">10 MLD</output>
+                </div>
+                <input id="calc-imp-loss" type="range" min="0" max="30" step="1" value="10">
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="calc-imp-dead">Dead / Lahar Sediment Reserve (%)</label>
+                  <output id="out-imp-dead" for="calc-imp-dead">20%</output>
+                </div>
+                <input id="calc-imp-dead" type="range" min="0" max="40" step="5" value="20">
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="metric-ledger" id="water-cooling-metrics"></div>
+
+            <div class="sub-panel">
+              <h3>Jan–Apr Impoundment Volume (Usable vs. Gross)</h3>
+              <div class="metric-ledger compact" id="water-impound-metrics"></div>
+              <p class="panel-note">Reported NCC well ceiling (Aug 2026): <strong>20 MLD</strong> · Candidate rivers: Cutcut, O&rsquo;Donnell, Bangut · Zero-inflow sensitivity.</p>
+            </div>
+
+            <div class="sub-panel">
+              <h3>Off-Site Grid-Basin Thermal Cooling Proxy (Separate Basin)</h3>
+              <div class="metric-ledger compact" id="water-offsite-metrics"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- BAND 3: FISCAL, TRAIN TAX INVERSION & LEASE / SCIT COMPARATORS -->
+      <article class="calc-band" aria-labelledby="calc-fiscal-title">
+        <div class="calc-band-header">
+          <div>
+            <span class="band-index">03</span>
+            <h2 id="calc-fiscal-title">TRAIN Income Tax Inversion, Lease Benchmarks &amp; Capas SCIT Split</h2>
+          </div>
+          <p class="band-source">Formula parity: <code>models/fiscal_jobs_model.py</code> · Public NPV: <span class="unknown-inline">insufficient_data (DOC-001 omits rent, term &amp; capex floor)</span></p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <p class="sub-eyebrow">TRAIN 6-Bracket Inversion (NIRC &sect;24(A)(2)(a))</p>
+            <div class="segment-tabs compact-tabs" id="train-horizon-tabs" role="group" aria-label="Tax collection horizon">
+              <button type="button" class="segment-tab is-active" data-horizon="1">1-Year Annual</button>
+              <button type="button" class="segment-tab" data-horizon="25">25-Year Cumulative</button>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-workers">Direct Workers</label>
+                <output id="out-workers" for="calc-workers">190,000</output>
+              </div>
+              <input id="calc-workers" type="range" min="130000" max="190000" step="5000" value="190000">
+              <div class="range-ticks"><span>130,000</span><span>160,000</span><span>190,000</span></div>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-tax-target">Headline Income Tax Target (&#8369; Billion)</label>
+                <output id="out-tax-target" for="calc-tax-target">&#8369;68 B</output>
+              </div>
+              <input id="calc-tax-target" type="range" min="68" max="75" step="1" value="68">
+              <div class="range-ticks"><span>&#8369;68B</span><span>&#8369;71B</span><span>&#8369;75B</span></div>
+            </div>
+
+            <div class="divider-top">
+              <p class="sub-eyebrow">Lease &amp; SCIT Comparators</p>
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="calc-takeup">Parcel Take-Up Fraction of 1,618.74 ha</label>
+                  <output id="out-takeup" for="calc-takeup">100%</output>
+                </div>
+                <input id="calc-takeup" type="range" min="10" max="100" step="5" value="100">
+              </div>
+
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="calc-scit-gross">Hypothetical Gross Earned Income (&#8369; Million)</label>
+                  <output id="out-scit-gross" for="calc-scit-gross">&#8369;1,000 M</output>
+                </div>
+                <input id="calc-scit-gross" type="range" min="100" max="10000" step="100" value="1000">
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="metric-ledger" id="train-metrics"></div>
+
+            <div class="sub-panel">
+              <h3>Lease Terms: DOC-001 Proposal vs. IE1 Linear Comparator</h3>
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Term</th>
+                    <th scope="col">DOC-001 (Apr 2026 Proposal)</th>
+                    <th scope="col">IE1 Scaled Comparator</th>
+                  </tr>
+                </thead>
+                <tbody id="lease-tbody"></tbody>
+              </table>
+            </div>
+
+            <div class="sub-panel">
+              <h3>5% SCIT Revenue Split: RA 9400 &sect;2 (2%) vs. Proposed HB 11758 &sect;28 (1%)</h3>
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Recipient</th>
+                    <th scope="col" class="num-col">RA 9400 &sect;2 (CFZ Law)</th>
+                    <th scope="col" class="num-col">HB 11758 &sect;28 (Filed Bill)</th>
+                  </tr>
+                </thead>
+                <tbody id="scit-tbody"></tbody>
+              </table>
+              <p class="panel-note">Actual Capas transfer: <span class="unknown-inline">Unknown / Unspecified (QST-010)</span>. HB 11758 is a filed bill, not enacted law; 1% equals half of RA 9400&rsquo;s 2% host share only if the same parcel would otherwise qualify under CFZ.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- BAND 4: HOUSEHOLD TARIFF SHOCK & TARLAC WAGE BENCHMARKS -->
+      <article class="calc-band" aria-labelledby="calc-households-title">
+        <div class="calc-band-header">
+          <div>
+            <span class="band-index">04</span>
+            <h2 id="calc-households-title">Household Tariff Shock vs. PIDS Strata &amp; Tarlac Daily Wages</h2>
+          </div>
+          <p class="band-source">Formula parity: <code>models/households_model.py</code> · Actual bill delta: <span class="unknown-inline">Unknown / Unspecified</span></p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <div class="preset-row" aria-label="Tariff shock presets">
+              <span class="preset-label">Hypothetical Shock</span>
+              <button type="button" class="preset-btn" data-shock="0.25">&#8369;0.25/kWh</button>
+              <button type="button" class="preset-btn is-active" data-shock="0.50">&#8369;0.50/kWh</button>
+              <button type="button" class="preset-btn" data-shock="1.00">&#8369;1.00/kWh</button>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-shock">Electricity Tariff Shock (&#8369; / kWh)</label>
+                <output id="out-shock" for="calc-shock">&#8369;0.50 / kWh</output>
+              </div>
+              <input id="calc-shock" type="range" min="0.05" max="2.00" step="0.05" value="0.50">
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="calc-kwh">Monthly Household Consumption (kWh)</label>
+                <output id="out-kwh" for="calc-kwh">200 kWh</output>
+              </div>
+              <input id="calc-kwh" type="range" min="50" max="1000" step="25" value="200">
+              <div class="range-ticks"><span>50</span><span>100 (unit)</span><span>200</span><span>500</span><span>1,000</span></div>
+            </div>
+
+            <div class="control-group full-width">
+              <label for="calc-sector" class="control-label">Tarlac RTWPB-III-27 Wage Sector</label>
+              <select id="calc-sector">
+                <option value="non_agriculture">Non-Agriculture (&#8369;600 &rarr; &#8369;645/day on 2026-12-30)</option>
+                <option value="agriculture">Agriculture (&#8369;570 &rarr; &#8369;615/day on 2026-12-30)</option>
+                <option value="retail">Retail &amp; Service (&#8369;590 &rarr; &#8369;635/day on 2026-12-30)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="metric-ledger" id="household-metrics"></div>
+
+            <div class="sub-panel">
+              <h3>Share of PIDS 2023 Family-of-Five Monthly Income Cutoffs (Constant-Price Stress)</h3>
+              <table class="mini-table">
+                <thead>
+                  <tr>
+                    <th scope="col">PIDS Stratum</th>
+                    <th scope="col" class="num-col">Upper Monthly Cutoff (2023 &#8369;)</th>
+                    <th scope="col" class="num-col">Shock Share at Cutoff</th>
+                  </tr>
+                </thead>
+                <tbody id="pids-tbody"></tbody>
+              </table>
+              <p class="panel-note">Keep 2023 PIDS income bands separate from nominal 2026 wages and tariff changes. One-time Binyayan farm offer analogue (HRW Nov 2026): <strong>&#8369;300,000/ha</strong> — kept outside recurring monthly cash flows.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Pax Silica Philippines Dossier</strong> &mdash; Zero-backend static explorer bound dynamically to <code>graph.json</code>.</p>
+      <p>Facts, estimates, and unknowns strictly separated. Blank numeric values denote unverified or undisclosed terms, never zero.</p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

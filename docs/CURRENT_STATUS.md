@@ -1,7 +1,7 @@
 # Pax Silica in the Philippines — Current Status Dashboard
 
 **Last Verified Cutoff:** `2026-12-24` (`Asia/Manila`, `UTC+8`)  
-**Canonical Data Snapshot:** [`graph/graph.json`](../graph/graph.json) (`264` nodes, `25` edges, `13` archived primary official PDFs in [`documents/pdfs/`](../documents/pdfs/), `3` verbatim Palace/FSI captures, `7` reconciled Clash Gate 1 disputes in [`clash/disputes.csv`](../clash/disputes.csv))
+**Canonical Data Snapshot:** [`graph/graph.json`](../graph/graph.json) (`482` nodes, `60` edges, `208` verified sources, `56` reconciled claims, `13` archived primary official PDFs in [`documents/pdfs/`](../documents/pdfs/), `3` verbatim Palace/FSI captures, `28` reconciled disputes in [`clash/disputes.csv`](../clash/disputes.csv), `21/21` unit tests passing)
 
 ---
 
@@ -39,5 +39,5 @@ Tracked in [`graph/open_questions.csv`](../graph/open_questions.csv):
 - **`QST-002`:** Undisclosed BCDA/DTI draft framework submitted to Malacañang (and origin of alleged 99-yr / 40% master-tenant terms).
 - **`QST-003`:** U.S. State Dept. internal `22 U.S.C. § 2697` / `2 FAM 962.4` action memorandum.
 - **`QST-004`:** Full text & project annexes of the Sept 25, 2026 `>$126M` DEPDev SOAG.
-- **`QST-005` / `QST-006`:** July 23 BCDA fiscal slide deck, project EIA/ECC status (vs. 2017 General ECC), NGCP System Impact Study, and NWRB water filings.
+- **`QST-005` / `QST-006`:** July 23 BCDA fiscal slide deck, project EIA/ECC status (vs. 2017/2019 NCC General ECC), NGCP System Impact Study, and NWRB water filings.
 - **`QST-008`:** Post-Jan 5, 2027 U.S. Pax Silica leadership and reason for Philippines' absence from the San Francisco Declaration.
