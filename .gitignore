@@ -1,0 +1,42 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local scratch & private working drafts
+scratch/
+*.local.md
+*.tmp
+*.bak
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Secrets & local environment variables
+.env
+.env.*
+!.env.example
+
+# Large local archives / caches
+*.zip
+*.tar.gz
+*.sqlite-journal

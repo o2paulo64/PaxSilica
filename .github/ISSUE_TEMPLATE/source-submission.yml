@@ -1,0 +1,60 @@
+name: Source Submission
+description: Suggest a primary document, article, paper, or dataset to index
+title: "[Source] "
+body:
+  - type: input
+    id: source_title
+    attributes:
+      label: Source Title
+      placeholder: Full title of the document, article, or dataset
+    validations:
+      required: true
+  - type: input
+    id: author_org
+    attributes:
+      label: Author or Organization
+      placeholder: Publisher, agency, or authors
+    validations:
+      required: true
+  - type: input
+    id: date_published
+    attributes:
+      label: Publication Date
+      placeholder: YYYY-MM-DD
+    validations:
+      required: false
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Source Type
+      options:
+        - Official Document
+        - Report / Whitepaper
+        - Academic Paper
+        - News / Journalism
+        - Dataset
+        - Speech / Hearing / Video
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: archive_url
+    attributes:
+      label: Archive URL (optional)
+      placeholder: https://web.archive.org/...
+    validations:
+      required: false
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Why This Source Matters
+      description: Brief note on relevance or key claims to verify.
+    validations:
+      required: false

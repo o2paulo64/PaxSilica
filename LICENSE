@@ -1,0 +1,15 @@
+# Licensing
+
+This repository uses a **dual-licensing model** to keep research materials openly reusable with attribution while keeping code and scripts permissive for software reuse:
+
+- **Research, Documentation, Datasets, and Visual Assets** (`docs/`, `sources/`, `data/`, `timeline/`, `assets/`, `templates/`, and Markdown documentation):
+  Licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+  See [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0) for the full license text.
+
+- **Code, Scripts, and Analytical Notebooks** (`analysis/` and any source code, scripts, or tooling files elsewhere in the repository):
+  Licensed under the **MIT License**.
+  See [`LICENSE-MIT`](LICENSE-MIT) for the full license text.
+
+## Third-Party Materials
+
+External documents, excerpts, datasets, or media referenced or linked from this repository remain subject to the copyright and licensing terms of their respective original authors and publishers. Always record provenance and license information in [`sources/sources-index.csv`](sources/sources-index.csv).

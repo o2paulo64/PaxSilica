@@ -1,0 +1,33 @@
+name: Research Question
+description: Propose or track an open research question or investigation thread
+title: "[Question] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research Question
+      description: State the core question clearly and concisely.
+      placeholder: What specific question are we trying to answer?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & Context
+      description: Why does this question matter, and what boundaries apply?
+    validations:
+      required: false
+  - type: textarea
+    id: starting_sources
+    attributes:
+      label: Starting Sources or Leads
+      description: Links, documents, datasets, or source IDs to begin investigating.
+    validations:
+      required: false
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Expected Output
+      description: e.g., research note in docs/, dataset in data/, or timeline update.
+    validations:
+      required: false
