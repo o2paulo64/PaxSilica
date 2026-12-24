@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use research notes, datasets, or scripts from this repository, please cite it using the metadata below."
+title: "PaxSilica"
+type: dataset
+repository-code: "https://github.com/o2paulo64/PaxSilica"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - name: "PaxSilica Research Contributors"
+    alias: "o2paulo64"
