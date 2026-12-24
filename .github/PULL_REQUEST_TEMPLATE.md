@@ -1,21 +1,24 @@
 ## Summary
 
-<!-- Briefly describe what this pull request adds or updates. -->
+<!-- Briefly describe what this pull request adds, disputes, or corrects. -->
 
 ## Type of Change
 
-- [ ] Research note or brief (`docs/`)
-- [ ] Source index / summary (`sources/`)
-- [ ] Dataset (`data/`)
-- [ ] Analysis script or notebook (`analysis/`)
-- [ ] Timeline entry (`timeline/`)
-- [ ] Visual asset (`assets/`)
-- [ ] Repository organization or templates
+- [ ] Canonical knowledge graph update (`graph/`)
+- [ ] Primary public document / PDF archive (`documents/`)
+- [ ] Independent AI run or social pulse (`runs/`)
+- [ ] Adversarial clash / judge ruling (`clash/`)
+- [ ] Quantitative model or test (`models/`, `tests/`)
+- [ ] Reader dossier or labeled opinion (`docs/`, `opinions/`)
+- [ ] Dated update or correction (`updates/`)
+- [ ] Scripts, site, prompts, or living skill (`scripts/`, `site/`, `prompts/`, `skills/`)
 
-## Research Hygiene Checklist
+## Verification Checklist
 
-- [ ] Filenames follow `kebab-case` (and `YYYY-MM-DD-slug.md` for dated notes)
-- [ ] New sources are logged in `sources/sources-index.csv` with archive links where available
-- [ ] Raw data in `data/raw/` was not modified in place
-- [ ] Facts and citations are clearly distinguished from interpretation
-- [ ] No paywalled/copyrighted third-party files or local secrets are included
+- [ ] `python3 scripts/validate_graph.py` passes with zero errors
+- [ ] `python3 scripts/build_graph.py` regenerated `graph/graph.json` cleanly
+- [ ] `python3 -m unittest discover -s tests -v` passes
+- [ ] Every factual claim cites a valid `source_id` and locator; syndicated echoes link `upstream_id`
+- [ ] Unknown numbers are left blank (never `0`) and logged in `graph/open_questions.csv`
+- [ ] Facts (`graph/`, `docs/`) are cleanly separated from commentary (`opinions/`)
+- [ ] No paywalled/copyrighted third-party files, private personal info, or secrets are included

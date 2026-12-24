@@ -1,15 +1,15 @@
 # Licensing
 
-This repository uses a **dual-licensing model** to keep research materials openly reusable with attribution while keeping code and scripts permissive for software reuse:
+This repository uses a **dual-licensing model** to keep research materials openly reusable with attribution while keeping code, models, and tooling permissive for software reuse:
 
-- **Research, Documentation, Datasets, and Visual Assets** (`docs/`, `sources/`, `data/`, `timeline/`, `assets/`, `templates/`, and Markdown documentation):
+- **Research, Knowledge Graph Datasets, Documentation, Opinions, and Visual Assets** (`graph/`, `docs/`, `opinions/`, `clash/`, `runs/`, `updates/`, `prompts/`, `assets/`, and Markdown documentation):
   Licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
   See [`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0) for the full license text.
 
-- **Code, Scripts, and Analytical Notebooks** (`analysis/` and any source code, scripts, or tooling files elsewhere in the repository):
+- **Code, Quantitative Models, Scripts, Tests, Skills, and Site Code** (`models/`, `scripts/`, `tests/`, `site/`, `skills/`, and any source code elsewhere in the repository):
   Licensed under the **MIT License**.
   See [`LICENSE-MIT`](LICENSE-MIT) for the full license text.
 
-## Third-Party Materials
+## Third-Party & Official Public Materials
 
-External documents, excerpts, datasets, or media referenced or linked from this repository remain subject to the copyright and licensing terms of their respective original authors and publishers. Always record provenance and license information in [`sources/sources-index.csv`](sources/sources-index.csv).
+External documents, government PDFs, excerpts, datasets, or media archived in [`documents/`](documents/) or linked from [`graph/sources.csv`](graph/sources.csv) remain subject to the copyright, public-domain status, and licensing terms of their respective original authors, agencies, or publishers. Always record provenance and license status in [`graph/sources.csv`](graph/sources.csv).

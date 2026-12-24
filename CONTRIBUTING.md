@@ -1,30 +1,32 @@
-# Contributing to PaxSilica
+# Contributing to Pax Silica
 
-Thank you for contributing to this research repository. To keep research notes, sources, and datasets consistent and verifiable, please follow these guidelines.
+Thank you for helping verify, challenge, or expand this public research repository. Every contribution — human or AI-assisted — must meet the same evidence standards.
 
 ## Research Hygiene
 
-1. **Cite primary sources whenever possible.** Record every referenced source in [`sources/sources-index.csv`](sources/sources-index.csv) with a unique `source_id` (e.g., `SRC-001`) and include an archive link (e.g., Wayback Machine or archive.today) when available.
-2. **Distinguish facts from interpretation.** Clearly separate verified observations, quotes, and data from hypotheses, commentary, or open questions.
-3. **Preserve raw data.** Never overwrite files in [`data/raw/`](data/raw/). Document transformations via scripts in [`analysis/`](analysis/) and write derived outputs to [`data/processed/`](data/processed/).
-4. **Respect third-party rights.** Do not commit paywalled full-text PDFs or copyrighted works without permission. Link to them and write your own structured summary instead.
+1. **Primary sources first.** Record every cited source in [`graph/sources.csv`](graph/sources.csv) with a unique `source_id` (`SRC-001`, ...) and include an archive link (Wayback Machine / archive.today) when available. Link syndicated/derivative articles to their `upstream_id`.
+2. **Distinguish facts from interpretation and opinion.** Factual claims belong in [`graph/claims.csv`](graph/claims.csv) and [`docs/`](docs/) with locators (page, clause, timestamp). Commentary, steelmen, and perspective columns belong strictly in [`opinions/`](opinions/).
+3. **Never blur project stage.** Always tag whether something is a proposal, negotiation, signed instrument, funded project, under construction, operational, stalled, or withdrawn.
+4. **Preserve public provenance & respect copyright.** Only commit official public-domain government documents or explicitly permitted files to [`documents/pdfs/`](documents/pdfs/) (with SHA-256 hash and source URL). Never commit paywalled PDFs, copyrighted full texts, private personal information, or credentials.
+5. **Unknown ≠ zero.** Leave missing numbers blank (`""`) and log the gap in [`graph/open_questions.csv`](graph/open_questions.csv).
 
-## File & Naming Conventions
+## Validation Before Submitting a Pull Request
 
-- Use **lowercase `kebab-case`** for filenames (no spaces or special characters).
-- Prefix dated notes with **ISO 8601 dates**: `YYYY-MM-DD-topic-slug.md`.
-- Start new Markdown files from the relevant template in [`templates/`](templates/).
-- Keep YAML frontmatter fields (`title`, `date`, `status`, `tags`, `sources`) up to date.
+Run all checks locally and include the output in your PR description:
 
-## Branch & Pull Request Workflow
+```bash
+python3 scripts/validate_graph.py
+python3 scripts/build_graph.py
+python3 -m unittest discover -s tests -v
+```
 
-1. Create a descriptive branch (e.g., `note/topic-name`, `source/add-report`, `data/clean-dataset`).
-2. Make focused, well-scoped commits with clear messages.
-3. Open a Pull Request and complete the checklist in the PR template.
-4. For open research questions or source suggestions before drafting, open an Issue using the templates under `.github/ISSUE_TEMPLATE/`.
+## Corrections & Disputes
+
+Found a factual error, misread clause, broken unit conversion, or missing counterevidence?
+- Open an issue using `.github/ISSUE_TEMPLATE/`, or submit a PR adding a dated entry to [`updates/CORRECTIONS.md`](updates/CORRECTIONS.md) and updating the affected `graph/claims.csv` row without erasing historical records.
 
 ## Licensing of Contributions
 
 By contributing to this repository, you agree that:
-- Research notes, documentation, datasets, and visual assets are licensed under **CC BY 4.0** ([`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0)).
-- Code, scripts, and analytical notebooks are licensed under the **MIT License** ([`LICENSE-MIT`](LICENSE-MIT)).
+- Research notes, graph datasets, documentation, and visual assets are licensed under **CC BY 4.0** ([`LICENSE-CC-BY-4.0`](LICENSE-CC-BY-4.0)).
+- Code, models, scripts, tests, and site code are licensed under the **MIT License** ([`LICENSE-MIT`](LICENSE-MIT)).

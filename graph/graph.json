@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.1.0",
+  "generated_at_manila": "2026-12-24T17:47:34+08:00",
+  "summary": {
+    "total_nodes": 0,
+    "total_edges": 0,
+    "table_counts": {
+      "sources": 0,
+      "entities": 0,
+      "documents": 0,
+      "projects": 0,
+      "investments": 0,
+      "events": 0,
+      "claims": 0,
+      "countries": 0,
+      "stakeholders": 0,
+      "open_questions": 0,
+      "edges": 0
+    },
+    "claim_verdicts": {},
+    "open_questions_status": {}
+  },
+  "nodes": [],
+  "edges": [],
+  "tables": {
+    "sources": [],
+    "entities": [],
+    "documents": [],
+    "projects": [],
+    "investments": [],
+    "events": [],
+    "claims": [],
+    "countries": [],
+    "stakeholders": [],
+    "open_questions": [],
+    "edges": []
+  }
+}

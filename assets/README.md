@@ -1,10 +1,7 @@
-# Assets (`assets/`)
+# Visual Assets (`assets/`)
 
-Store diagrams, charts, maps, and visual exports referenced in Markdown notes here.
+Verified maps, charts, Mermaid diagrams, and public visual evidence supporting the dossier.
 
-## Guidelines
-
-- Prefer vector formats (`svg`) or clean lossless exports (`png`) for charts and diagrams.
-- Use descriptive `kebab-case` names (e.g., `2026-12-supply-chain-diagram.svg`).
-- Keep editable diagram sources (e.g., Mermaid, Draw.io, Excalidraw) alongside exported images when possible.
-- Attribute any third-party figures clearly and verify their license before committing.
+- Cite data sources, dates, and geographic boundaries on every figure.
+- Clearly label speculative or unverified links in diagrams.
+- Keep machine-readable source data for charts inside [`graph/`](../graph/) or [`models/`](../models/).
